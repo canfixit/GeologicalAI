@@ -136,7 +136,7 @@ resource "aws_lambda_function" "terrain_data" {
   function_name    = "${var.project_name}-terrain-data"
   role             = aws_iam_role.lambda_role.arn
   handler          = "index.handler"
-  runtime          = "nodejs18.x"
+  runtime          = "nodejs22.x"
   filename         = "${path.module}/lambda/terrain-data.zip"
   source_code_hash = filebase64sha256("${path.module}/lambda/terrain-data.zip")
   timeout          = 30
@@ -159,7 +159,7 @@ resource "aws_lambda_function" "insights" {
   function_name    = "${var.project_name}-insights"
   role             = aws_iam_role.lambda_role.arn
   handler          = "index.handler"
-  runtime          = "nodejs18.x"
+  runtime          = "nodejs22.x"
   filename         = "${path.module}/lambda/insights.zip"
   source_code_hash = filebase64sha256("${path.module}/lambda/insights.zip")
   timeout          = 30
@@ -182,7 +182,7 @@ resource "aws_lambda_function" "analysis" {
   function_name    = "${var.project_name}-analysis"
   role             = aws_iam_role.lambda_role.arn
   handler          = "index.handler"
-  runtime          = "nodejs18.x"
+  runtime          = "nodejs22.x"
   filename         = "${path.module}/lambda/analysis.zip"
   source_code_hash = filebase64sha256("${path.module}/lambda/analysis.zip")
   timeout          = 30

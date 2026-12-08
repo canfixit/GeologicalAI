@@ -4,3 +4,14 @@ dist
 server/public
 vite.config.ts.*
 *.tar.gz
+# Terraform: state files can contain secrets; provider cache and build outputs are local
+terraform/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+tfplan
+terraform/lambda/*.zip
+
+# Security harness raw logs (curated results are committed explicitly)
+docs/security/results/ci/

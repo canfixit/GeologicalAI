@@ -6,6 +6,11 @@ terraform {
       source  = "hashicorp/aws"
       version = "~> 5.0"
     }
+    # Previously used (random_id.suffix) but undeclared, so it floated to any version.
+    random = {
+      source  = "hashicorp/random"
+      version = "~> 3.6"
+    }
   }
   
   # Uncomment and fill in appropriate values if you want to use S3 backend

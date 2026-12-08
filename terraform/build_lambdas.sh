@@ -1,24 +1,25 @@
 #!/bin/bash
+# Package Lambda functions as reproducible zip archives.
+#
+# Same source => byte-identical zip => stable source_code_hash, so Terraform only
+# redeploys a function when its code actually changes, and the archive digest can be
+# compared against the reviewed source. Achieved by fixing file mtimes, sorting
+# entries and excluding extra attributes (-X).
+set -euo pipefail
+cd "$(dirname "$0")"
 
-# Create terraform/lambda directory if it doesn't exist
-mkdir -p lambda
+FIXED_MTIME="200001010000.00" # 2000-01-01 00:00 UTC
 
 echo "Building Lambda functions..."
-
-# Create zip files for each Lambda function
-echo "Building terrain-data Lambda..."
-cd lambda/terrain-data
-zip -r ../terrain-data.zip .
-cd ../..
-
-echo "Building insights Lambda..."
-cd lambda/insights
-zip -r ../insights.zip .
-cd ../..
-
-echo "Building analysis Lambda..."
-cd lambda/analysis
-zip -r ../analysis.zip .
-cd ../..
+for fn in terrain-data insights analysis; do
+  echo "Building ${fn} Lambda..."
+  rm -f "lambda/${fn}.zip"
+  (
+    cd "lambda/${fn}"
+    find . -type f -exec env TZ=UTC touch -t "$FIXED_MTIME" {} +
+    find . -type f | LC_ALL=C sort | zip -X -q "../${fn}.zip" -@
+  )
+  sha256sum "lambda/${fn}.zip"
+done
 
 echo "All Lambda functions built successfully."
