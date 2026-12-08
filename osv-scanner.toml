@@ -1,0 +1,26 @@
+# OSV-Scanner risk acceptances.
+#
+# Each entry is a documented, time-boxed acceptance of a known advisory that is
+# not reachable in a deployed runtime. When `ignoreUntil` passes the finding
+# reappears in CI and scheduled monitoring and must be re-reviewed.
+# Full rationale: docs/security/SUPPLY_CHAIN_ASSESSMENT.md (Residual risk).
+
+[[IgnoredVulns]]
+id = "GHSA-67mh-4wv8-2f99"
+ignoreUntil = 2027-03-09T00:00:00Z
+reason = """R2: esbuild <=0.24.2 development-server CORS issue. Only present as esbuild 0.18/0.19 \
+inside drizzle-kit (dev-only migration CLI) which never calls esbuild serve(). drizzle-kit \
+0.31.x still depends on @esbuild-kit/esm-loader, so upgrading does not remove it."""
+
+[[IgnoredVulns]]
+id = "GHSA-rj75-hqrm-r3gf"
+ignoreUntil = 2027-03-09T00:00:00Z
+reason = """R3: postcss-selector-parser quadratic parsing (DoS). Build-time only, via \
+@tailwindcss/typography, processing first-party CSS. No attacker-controlled input."""
+
+[[IgnoredVulns]]
+id = "GHSA-mrhx-c7xc-m3w5"
+ignoreUntil = 2027-03-09T00:00:00Z
+reason = """R4: zod <4.6.6 memory exhaustion on oversized constrained input. zod is only used \
+by shared/schema.ts (drizzle-zod insert schema) which no route uses for request validation. \
+Fix requires zod v4 + drizzle-zod migration; tracked as follow-up."""

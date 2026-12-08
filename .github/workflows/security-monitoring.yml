@@ -1,0 +1,75 @@
+name: Security Monitoring
+
+# Continuous SCA: re-scans the committed lockfiles daily so newly published advisories
+# are detected even when no code changes. Results go to GitHub code scanning (Security tab).
+# Complements Dependabot alerts with a second, independent advisory source (OSV.dev)
+# and reachability-aware Go analysis (govulncheck).
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    paths:
+      - "package-lock.json"
+      - "server/go.sum"
+      - "osv-scanner.toml"
+      - ".github/workflows/security-monitoring.yml"
+  schedule:
+    - cron: "41 5 * * *" # daily 05:41 UTC
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  osv-scanner:
+    name: OSV-Scanner (npm + Go)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      security-events: write # upload SARIF
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Scan lockfiles
+        id: scan
+        run: |
+          set +e
+          docker run --rm -v "$PWD":/src \
+            ghcr.io/google/osv-scanner@sha256:a70ffffc2bfd33482953e5d6b64c6fcdb30239717a07b0f0d3ab2859ce3e4cde \
+            scan source -r /src --format sarif --output /src/osv.sarif
+          rc=$?
+          echo "exit_code=$rc" >> "$GITHUB_OUTPUT"
+          # 0 = clean, 1 = vulnerabilities found (reported via SARIF); anything else is a tool error.
+          if [ "$rc" -gt 1 ]; then echo "::error::osv-scanner failed with exit code $rc"; exit "$rc"; fi
+
+      - uses: github/codeql-action/upload-sarif@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
+        if: always() && hashFiles('osv.sarif') != ''
+        with:
+          sarif_file: osv.sarif
+          category: osv-scanner
+
+      - name: Fail on unaccepted vulnerabilities
+        if: steps.scan.outputs.exit_code == '1'
+        run: |
+          echo "::error::New vulnerabilities not covered by osv-scanner.toml. See the Security tab."
+          exit 1
+
+  govulncheck:
+    name: govulncheck
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version: "1.27.x"
+          cache-dependency-path: server/go.sum
+      - working-directory: server
+        run: go run golang.org/x/vuln/cmd/govulncheck@v1.10.0 ./...

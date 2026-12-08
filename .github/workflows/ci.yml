@@ -1,0 +1,108 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  regression:
+    name: Build, smoke and regression tests
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      # Same digest-pinned harness used locally: npm ci + signature check, lockfile lint,
+      # tsc (no new errors), build, prod/dev smoke tests against the real Go backend,
+      # and a dev-server check that denied requests are refused without stopping the server.
+      - name: Run regression harness
+        env:
+          LABEL: ci
+        run: |
+          mkdir -p "docs/security/results/$LABEL"
+          HOST_UID=$(id -u) HOST_GID=$(id -g) \
+            docker compose -f scripts/security/compose.yml run --rm regression
+          cat "docs/security/results/$LABEL/regression-$LABEL.md" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload regression report
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: regression-report
+          path: docs/security/results/ci/
+          retention-days: 14
+
+      - name: Tear down
+        if: always()
+        run: docker compose -f scripts/security/compose.yml down -v
+
+  go:
+    name: Go build, vet and govulncheck
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    defaults:
+      run:
+        working-directory: server
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version: "1.27.x" # supported toolchain; go.mod's `go 1.18` is only a minimum
+          cache-dependency-path: server/go.sum
+      - run: go mod verify
+      - run: go build -trimpath ./...
+      - run: go vet ./...
+      - name: govulncheck (reachability-aware)
+        run: go run golang.org/x/vuln/cmd/govulncheck@v1.10.0 ./...
+
+  workflow-lint:
+    name: Lint GitHub Actions workflows
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: actionlint
+        run: |
+          docker run --rm -v "$PWD":/repo -w /repo \
+            rhysd/actionlint@sha256:b1934ee5f1c509618f2508e6eb47ee0d3520686341fec936f3b79331f9315667 -no-color
+
+  terraform:
+    name: Terraform validate (no credentials)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    defaults:
+      run:
+        working-directory: terraform
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: hashicorp/setup-terraform@dfe3c3f87815947d99a8997f908cb6525fc44e9e # v4.0.1
+        with:
+          terraform_version: "1.14.9"
+          terraform_wrapper: false
+      - run: bash build_lambdas.sh
+      - run: terraform init -backend=false -input=false -lockfile=readonly
+      - run: terraform validate

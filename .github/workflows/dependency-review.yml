@@ -1,0 +1,33 @@
+name: Dependency Review
+
+# Blocks pull requests that introduce dependencies with known vulnerabilities.
+# Only changes introduced by the PR are evaluated, so existing accepted residual
+# risk (docs/security/SUPPLY_CHAIN_ASSESSMENT.md) does not block unrelated work.
+
+on:
+  pull_request:
+
+permissions: {}
+
+jobs:
+  dependency-review:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pull-requests: write # post the summary comment on failure
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/dependency-review-action@bbc44d14a204704ccc493733616cd1e93a0321ec # v5.0.1
+        with:
+          fail-on-severity: moderate
+          # Development scope is included on purpose: the most exploitable issue in the
+          # baseline (Vite dev server file disclosure) was in a devDependency.
+          fail-on-scopes: runtime, development
+          comment-summary-in-pr: on-failure
+          show-patched-versions: true
+          show-openssf-scorecard: true
+          warn-on-openssf-scorecard-level: 3

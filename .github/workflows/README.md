@@ -34,16 +34,20 @@ Create a file named `trust-policy.json`:
       "Action": "sts:AssumeRoleWithWebIdentity",
       "Condition": {
         "StringEquals": {
-          "token.actions.githubusercontent.com:aud": "sts.amazonaws.com"
-        },
-        "StringLike": {
-          "token.actions.githubusercontent.com:sub": "repo:<YOUR_GITHUB_USERNAME>/<YOUR_REPO_NAME>:*"
+          "token.actions.githubusercontent.com:aud": "sts.amazonaws.com",
+          "token.actions.githubusercontent.com:sub": "repo:<YOUR_GITHUB_ORG>/<YOUR_REPO_NAME>:environment:production"
         }
       }
     }
   ]
 }
 ```
+
+> **Security note.** The `sub` condition binds the role to the `production` GitHub
+> environment used by `deploy.yml`. A wildcard such as `repo:<org>/<repo>:*` would let a
+> workflow on *any* branch (including unreviewed feature branches) assume the production
+> role. Configure required reviewers on the `production` environment
+> (Settings → Environments) so every deployment needs an approval.
 
 Create a file named `permissions-policy.json`:
 
@@ -83,15 +87,17 @@ Create a file named `permissions-policy.json`:
         "logs:PutLogEvents"
       ],
       "Resource": "arn:aws:logs:*:*:*"
-    },
-    {
-      "Effect": "Allow",
-      "Action": "terraform:*",
-      "Resource": "*"
     }
   ]
 }
 ```
+
+> **Note.** `terraform:*` is not an AWS IAM action and has been removed. Because the
+> workflow runs `terraform apply`, the role also needs permissions to manage every
+> resource in `terraform/main.tf` (S3, Lambda, API Gateway, IAM role, CloudWatch Logs).
+> Scope these to the `react3goai-*` resource names rather than granting `*`, and store
+> Terraform state in a remote S3 backend (see `terraform/backend.tf`). Otherwise each
+> run starts from empty state on a fresh runner.
 
 Create the IAM role:
 
@@ -144,3 +150,17 @@ If you encounter issues with the GitHub Actions workflow:
 1. Check the workflow run logs in the GitHub Actions tab
 2. Verify that the IAM role has the necessary permissions
 3. Ensure the secrets are correctly set up in the GitHub repository
+
+## Supply-chain controls in the workflows
+
+| Workflow | Purpose |
+|---|---|
+| `ci.yml` | Regression harness (build, smoke tests, dev-server resilience), Go build/vet/govulncheck, actionlint, Terraform validate |
+| `dependency-review.yml` | Blocks PRs that add dependencies with known vulnerabilities (runtime **and** development scope) |
+| `security-monitoring.yml` | Daily OSV-Scanner + govulncheck, results in the Security tab |
+| `codeql.yml` | SAST for TypeScript, Go and the workflows themselves |
+| `scorecard.yml` | Weekly OpenSSF Scorecard (results not published externally until enabled) |
+| `deploy.yml` | Credential-free build, SBOM, SLSA provenance attestation, verification before deploy |
+
+All actions are pinned to full commit SHAs; Dependabot keeps them current. Each job declares
+the minimum `permissions` it needs, and the workflow default is `permissions: {}`.

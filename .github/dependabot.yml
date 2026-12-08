@@ -1,0 +1,65 @@
+version: 2
+
+# Version updates for every ecosystem in the repo. Security updates are configured in
+# repository settings and are NOT delayed by `cooldown`.
+#
+# `cooldown` waits before proposing a newly published version. Most malicious-package
+# incidents (hijacked maintainer accounts, worm-style npm compromises) are detected and
+# unpublished within days, so a short delay removes much of that exposure at little cost.
+
+updates:
+  - package-ecosystem: npm
+    directory: "/"
+    schedule:
+      interval: weekly
+      day: monday
+    cooldown:
+      default-days: 7
+      semver-major-days: 30
+    open-pull-requests-limit: 5
+    groups:
+      npm-minor-patch:
+        applies-to: version-updates
+        update-types: ["minor", "patch"]
+      npm-security:
+        applies-to: security-updates
+        patterns: ["*"]
+    labels: ["dependencies", "javascript"]
+
+  - package-ecosystem: gomod
+    directory: "/server"
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
+    labels: ["dependencies", "go"]
+
+  # Keeps the SHA-pinned actions current (Dependabot updates both SHA and version comment).
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
+    groups:
+      actions:
+        patterns: ["*"]
+    labels: ["dependencies", "ci"]
+
+  - package-ecosystem: terraform
+    directory: "/terraform"
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
+    labels: ["dependencies", "infrastructure"]
+
+  # Digest-pinned images in the verification harness.
+  - package-ecosystem: docker-compose
+    directory: "/scripts/security"
+    schedule:
+      interval: monthly
+    groups:
+      security-tooling:
+        patterns: ["*"]
+    labels: ["dependencies", "ci"]
