@@ -26,7 +26,10 @@ export async function setupVite(app: Express, server: Server) {
   const serverOptions = {
     middlewareMode: true,
     hmr: { server },
-    allowedHosts: true,
+    // NOTE: disables Vite's Host-header check (DNS-rebinding protection). Kept because the
+    // Replit preview proxy uses dynamic hostnames. Do not expose this dev server publicly;
+    // see docs/security/SUPPLY_CHAIN_ASSESSMENT.md (residual risk R1).
+    allowedHosts: true as const,
   };
 
   const vite = await createViteServer({
@@ -34,9 +37,11 @@ export async function setupVite(app: Express, server: Server) {
     configFile: false,
     customLogger: {
       ...viteLogger,
+      // Log only. Previously this called process.exit(1), so any request that Vite rejects
+      // (e.g. a path outside server.fs.allow) let an unauthenticated client kill the server.
+      // Fatal start-up errors still surface because createViteServer() rejects.
       error: (msg, options) => {
         viteLogger.error(msg, options);
-        process.exit(1);
       },
     },
     server: serverOptions,
