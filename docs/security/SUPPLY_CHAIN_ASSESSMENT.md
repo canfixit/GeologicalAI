@@ -18,33 +18,43 @@ Severity alone was a poor guide. The two "critical" advisories were **not exploi
 (Windows-only command injection in a build tool; an IP-spoofing bug that requires
 `trust proxy`, which the app does not set). The most dangerous issue was rated only
 *medium*: the **Vite dev-server file disclosure (CVE-2025-30208 and related advisories)**.
-It was exploitable because `.replit` deployed the application with `npm run dev`, which
-mounts the Vite dev server on a public port. Arbitrary file read was confirmed against the
-baseline in an isolated test container. Reproduction details are deliberately omitted from
-this public report.
+The `.replit` deployment configuration specified `npm run dev`, which mounts the Vite dev
+server on a public port, so a deployment made from that configuration would have exposed it.
+Arbitrary file read was reproduced locally against the baseline in an isolated test container.
+Live exposure on Replit was not verified, and the repository owner reports that there is no
+production deployment. Reproduction details are deliberately omitted from this public report.
 
 Fixing that dependency exposed an application bug. The custom Vite logger in
 `server/vite.ts` called `process.exit(1)` on every error. Once Vite correctly *rejected*
 disallowed requests, each rejection killed the server, so the dependency fix alone would
 have turned a file disclosure into a one-request denial of service. Both were fixed and
-verified, and the deployment now runs the production build (`npm run build` + `npm run start`).
+verified, and the `.replit` deployment configuration now specifies the production build
+(`npm run build` + `npm run start`).
 
 | Metric | Before | After |
 |---|---:|---:|
-| Unique advisories (OSV-Scanner, npm + Go) | **95** | **3** (documented, time-boxed acceptances) |
+| Unique OSV advisories across the npm and Go scan (OSV-Scanner) ‡ | **95** | **3** (2 build tooling, 1 Zod; exceptions through 2027-03-09) |
 | npm audit: critical / high / moderate / low | 2 / 22 / 15 / 3 | 0 / 1 / 6 / 0 * |
-| Packages with advisories reachable in a deployed runtime | 8 (Express chain ×4, Vite, nanoid, 2 in browser bundle) | **0** |
+| Packages with advisories present in a deployed runtime (package level: imported by the server or shipped in the browser bundle) | 8 (Express chain ×4, Vite, nanoid, 2 in browser bundle) | 1 (Zod, loaded by the production server) |
+| Vulnerable code paths identified as reachable in the assessed configuration (Go 1.27) § | not counted with this method | **0** |
 | Installed npm packages (lockfile) | 742 | 662 (−80) |
-| Vite dev-server file disclosure (F1) | Confirmed | **Fixed** (patched Vite; dev server no longer deployed) |
+| Vite dev-server file disclosure (F1) | Reproduced locally; live Replit exposure unverified | **Fixed** (patched Vite; `.replit` no longer specifies the dev server) |
 | Denied request terminates the server (F2) | Yes | **No** |
 | `deploy.yml` valid / actionlint findings | No (rejected by GitHub) / 9 | Yes / 0 |
 | Action references pinned to commit SHA | 0 / 6 | 32 / 32 |
 | OpenSSF Scorecard, local checks † | 4.2 | **8.0** (8.3 incl. documented acceptances) |
-| SBOM / build provenance | None | CycloneDX SBOM + SLSA provenance attestation per deploy |
+| SBOM / build provenance | None | `deploy.yml` is designed to produce a CycloneDX SBOM and SLSA provenance attestation and to verify build provenance before deployment (validated statically; not yet run, R10) |
 | Go stdlib advisories reachable (toolchain in `.replit`, Go 1.20) | 38 | 0 with CI toolchain (Go 1.27); `.replit` change pending (R6) |
 | Pre-existing TypeScript errors | 5 | 4 (none introduced) |
 
-\* All 7 npm-audit entries come from three root advisories in development/build tooling (section 7).
+\* All 7 npm-audit entries come from three root advisories: two in development/build tooling
+(esbuild inside `drizzle-kit`; postcss-selector-parser) and one in Zod, a runtime dependency
+(section 7, R2–R4). All three have exceptions through 2027-03-09.
+‡ All 95 baseline findings came from the npm lockfile; the Go module scan contributed none.
+§ Not comparable with the package-level row, which is why the two are reported separately.
+Production loads Zod; its affected code path (GHSA-mrhx-c7xc-m3w5) was assessed as unused,
+because no route validates requests with Zod. The result excludes the Replit Go 1.20
+configuration in `.replit` (see the Go stdlib row, A2 and R6).
 † Scorecard `--local` runs only the checks that need no GitHub API token. Branch-Protection,
 Code-Review, Maintained and similar checks are produced by `scorecard.yml` after merge.
 
@@ -82,8 +92,8 @@ packages named in Dependabot's open grouped PR #1, which is superseded by this w
 
 | ID | Finding | Advisory severity | Exploitability here | Exposure | Priority |
 |---|---|---|---|---|---|
-| F1 | Vite dev-server `server.fs.deny` bypasses (CVE-2025-30208, -31125, -31486, -46565, -58751/2, CVE-2026-39365, -112946) | Medium/Low | **Confirmed** in an isolated test: unauthenticated file read | `.replit` deployed `npm run dev` on Cloud Run, port 80, `allowedHosts: true` | **P0** |
-| F2 | `server/vite.ts` custom logger calls `process.exit(1)` on any Vite error | n/a (app bug) | **Confirmed**: one denied request terminates the server | Same as F1 | **P0** |
+| F1 | Vite dev-server `server.fs.deny` bypasses (CVE-2025-30208, -31125, -31486, -46565, -58751/2, CVE-2026-39365, -112946) | Medium/Low | **Reproduced locally** in an isolated container: unauthenticated file read | `.replit` deployment configuration specified `npm run dev` on Cloud Run, port 80, `allowedHosts: true`; live exposure unverified (owner reports no production deployment) | **P0** |
+| F2 | `server/vite.ts` custom logger calls `process.exit(1)` on any Vite error | n/a (app bug) | **Reproduced locally**: one denied request terminates the server | Same as F1 | **P0** |
 | F3 | `deploy.yml` invalid (`secrets` used in step `if:`), Node 16-era actions, mutable tags, workflow-wide `id-token: write`, builds a non-existent `client/package.json` | n/a | Pipeline never ran (0 runs in history) | CI/CD | **P0** |
 | F4 | Express chain: body-parser (CVE-2026-111181), path-to-regexp ReDoS (CVE-2026-4867), qs DoS (5 advisories) | High/Medium | Remote, unauthenticated DoS on JSON/URL parsing | Production server | **P1** |
 | F5 | `nanoid` phantom dependency at vulnerable 3.3.8 (CVE-2026-73086, -67214) | High | Low (called without arguments) | Server runtime; resolution can change silently | P1 |
@@ -177,7 +187,8 @@ not block unrelated work.
 
 ### Phase 6: SBOM, build integrity and provenance
 
-`deploy.yml` is restructured into three jobs:
+`deploy.yml` is restructured into three jobs. The design was validated statically (actionlint,
+JSON schema, `terraform validate`); it has not yet run against AWS (R10).
 
 ```
 build-frontend (no cloud credentials)      terraform-deploy (AWS OIDC, env: production)
@@ -194,8 +205,9 @@ build-frontend (no cloud credentials)      terraform-deploy (AWS OIDC, env: prod
 
 **Why the split matters:** npm lifecycle scripts from 545 third-party packages run during
 `npm ci`. In the old design they ran in the same job that later received AWS credentials.
-Now dependency code never runs in a job that holds cloud credentials, and the deploy job ships
-only an artifact whose signed provenance has been verified.
+In the new design, dependency code never runs in a job that holds cloud credentials, and the
+workflow is designed to verify build provenance before deployment, so the deploy job ships only
+an artifact whose signed provenance verifies.
 
 ### Phase 7: OpenSSF Scorecard
 
@@ -230,11 +242,11 @@ OpenSSF API.
 ## 5. Lessons worth keeping
 
 1. **CVSS is not risk.** Both "critical" advisories were unreachable here, while a "medium"
-   gave unauthenticated file read on the deployed service. Deployment context (`.replit`) mattered
+   gave unauthenticated file read when reproduced locally against what `.replit` would deploy. Deployment context (`.replit`) mattered
    more than the score.
 2. **"Dev dependency" is a claim about deployment, not about the package.** Vite was a
-   devDependency, yet the production server imports it and the hosting configuration runs the dev
-   server.
+   devDependency, yet the production server imports it and the hosting configuration specified the
+   dev server.
 3. **A security fix can create a new vulnerability.** The upgrade was correct, but app code turned
    "deny" into "crash". Only an end-to-end test against a running server caught it.
 4. **Delete before you patch.** Six unused packages accounted for 27 of the 95 advisories.
@@ -248,7 +260,7 @@ OpenSSF API.
 
 | # | Action | Why |
 |---|---|---|
-| A1 | **Redeploy in production mode**: this branch sets `.replit` `[deployment] build = npm run build` and `run = npm run start`. Redeploy, confirm the running revision uses it, and rotate any secret the old deployment could read. | Removes R1 at the root |
+| A1 | **Not applicable.** The repository owner reports that there is no production deployment, so there is nothing to redeploy. Live Replit exposure was not verified. Any future deployment should use this branch's `.replit` configuration (`npm run build` + `npm run start`). | R1 is resolved in configuration |
 | A2 | Update `.replit` modules to `nodejs-22` and a supported Go (`go-1.26`+) | Node 20 and Go 1.20 are EOL; Go 1.20 adds 38 reachable stdlib advisories |
 | A3 | Update the AWS role trust policy `sub` to `repo:canfixit/GeologicalAI:environment:production` (see `.github/workflows/README.md`) and add required reviewers to the `production` environment | Required by the new `environment:` in `deploy.yml`; prevents any branch from assuming the role |
 | A4 | Configure a remote Terraform backend (S3 + locking) before the first automated apply | CI runners start with empty state |
@@ -262,10 +274,10 @@ OpenSSF API.
 
 | ID | Risk | Likelihood / impact | Treatment | Review by |
 |---|---|---|---|---|
-| R1 | Dev server was publicly deployed with `allowedHosts: true` (DNS-rebinding protection off); the Vite dev server is not designed as an internet-facing service | Low (after A1) / High | **Resolved in config** (`.replit` production mode) and mitigated (patched Vite, no crash); confirm via A1 | Next deploy |
+| R1 | The `.replit` deployment configuration specified the dev server with `allowedHosts: true` (DNS-rebinding protection off); the Vite dev server is not designed as an internet-facing service. Live exposure unverified; owner reports no production deployment | Low / High | **Resolved in config** (`.replit` production mode) and mitigated (patched Vite, no crash); A1 not applicable | Before any deployment |
 | R2 | GHSA-67mh-4wv8-2f99: esbuild 0.18/0.19 dev-server CORS, inside `drizzle-kit` (dev CLI, never calls `serve`) | Very low / Low | Accepted until 2027-03-09 (`osv-scanner.toml`) | 2027-03-09 |
 | R3 | GHSA-rj75-hqrm-r3gf: postcss-selector-parser quadratic parsing; build-time, first-party CSS only | Very low / Low | Accepted until 2027-03-09 | 2027-03-09 |
-| R4 | GHSA-mrhx-c7xc-m3w5: zod 3 memory exhaustion; zod is used only for schema typing, and no route validates requests with it | Low / Medium | Accepted until 2027-03-09; follow-up: zod 4 + drizzle-zod migration before any request validation is added | 2027-03-09 |
+| R4 | GHSA-mrhx-c7xc-m3w5: zod 3 memory exhaustion. Zod is a runtime dependency that production loads (via `shared/schema.ts`), but no route validates requests with it, so the affected code path was assessed as unused | Low / Medium | Accepted until 2027-03-09; follow-up: zod 4 + drizzle-zod migration before any request validation is added | 2027-03-09 |
 | R5 | 27 further unused runtime dependencies (no current advisories) | n/a / Medium (surface) | Follow-up PR to remove them | Next sprint |
 | R6 | EOL toolchains in `.replit` (Node 20, Go 1.20) | Medium / Medium | A2 | Next deploy |
 | R7 | Lambda on `nodejs22.x` (EOL April 2027); `nodejs24.x` requires AWS provider v6 | Low / Low | Plan provider v6 migration | Q1 2027 |
