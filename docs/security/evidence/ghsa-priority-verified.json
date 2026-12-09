@@ -1,0 +1,732 @@
+{
+ "GHSA-jqcg-44mw-7w3h": {
+  "cve": "CVE-2026-90711",
+  "severity": "critical",
+  "cvss": 9.1,
+  "published": "2026-10-05",
+  "reviewed": true,
+  "ranges": [
+   [
+    "proxy-addr",
+    ">= 1.1.0, < 2.0.8",
+    "2.0.8"
+   ]
+  ],
+  "summary": "proxy-addr vulnerable to IP spoofing via IPv4-mapped IPv6 trust subnet"
+ },
+ "GHSA-ghv9-86vm-4v8m": {
+  "cve": "CVE-2026-137199",
+  "severity": "critical",
+  "cvss": null,
+  "published": "2026-12-01",
+  "reviewed": true,
+  "ranges": [
+   [
+    "cross-spawn",
+    ">= 7.0.0, < 7.1.0",
+    "7.1.0"
+   ],
+   [
+    "cross-spawn",
+    "< 6.0.7",
+    "6.0.7"
+   ]
+  ],
+  "summary": "cross-spawn: Command injection on Windows when spawning batch files"
+ },
+ "GHSA-m6qr-m48x-3xhh": {
+  "cve": "CVE-2026-137198",
+  "severity": "high",
+  "cvss": null,
+  "published": "2026-12-04",
+  "reviewed": true,
+  "ranges": [
+   [
+    "cross-spawn",
+    ">= 7.0.4, < 7.1.0",
+    "7.1.0"
+   ],
+   [
+    "cross-spawn",
+    "= 6.0.6",
+    "6.0.7"
+   ]
+  ],
+  "summary": "cross-spawn: Argument injection on Windows via backslashes before a double quote"
+ },
+ "GHSA-w3gc-668g-rf8f": {
+  "cve": "CVE-2026-137197",
+  "severity": "high",
+  "cvss": 8.1,
+  "published": "2026-12-04",
+  "reviewed": true,
+  "ranges": [
+   [
+    "cross-spawn",
+    ">= 7.0.0, < 7.1.1",
+    "7.1.1"
+   ],
+   [
+    "cross-spawn",
+    "< 6.0.8",
+    "6.0.8"
+   ]
+  ],
+  "summary": "cross-spawn: Command injection on Windows when the command is not a plain program name or path"
+ },
+ "GHSA-x574-m823-4x7w": {
+  "cve": "CVE-2025-30208",
+  "severity": "medium",
+  "cvss": 5.3,
+  "published": "2025-03-25",
+  "reviewed": true,
+  "ranges": [
+   [
+    "vite",
+    ">= 6.2.0, < 6.2.3",
+    "6.2.3"
+   ],
+   [
+    "vite",
+    ">= 6.1.0, < 6.1.2",
+    "6.1.2"
+   ],
+   [
+    "vite",
+    ">= 6.0.0, < 6.0.12",
+    "6.0.12"
+   ],
+   [
+    "vite",
+    ">= 5.0.0, < 5.4.15",
+    "5.4.15"
+   ],
+   [
+    "vite",
+    "< 4.5.10",
+    "4.5.10"
+   ]
+  ],
+  "summary": "Vite bypasses server.fs.deny when using ?raw??"
+ },
+ "GHSA-356w-63v5-8wf4": {
+  "cve": "CVE-2025-32395",
+  "severity": "medium",
+  "cvss": null,
+  "published": "2025-04-11",
+  "reviewed": true,
+  "ranges": [
+   [
+    "vite",
+    ">= 6.2.0, < 6.2.6",
+    "6.2.6"
+   ],
+   [
+    "vite",
+    ">= 6.1.0, < 6.1.5",
+    "6.1.5"
+   ],
+   [
+    "vite",
+    ">= 6.0.0, < 6.0.15",
+    "6.0.15"
+   ],
+   [
+    "vite",
+    ">= 5.0.0, < 5.4.18",
+    "5.4.18"
+   ],
+   [
+    "vite",
+    "< 4.5.13",
+    "4.5.13"
+   ]
+  ],
+  "summary": "Vite has an `server.fs.deny` bypass with an invalid `request-target`"
+ },
+ "GHSA-859w-5945-r5v3": {
+  "cve": "CVE-2025-46565",
+  "severity": "medium",
+  "cvss": null,
+  "published": "2025-04-30",
+  "reviewed": true,
+  "ranges": [
+   [
+    "vite",
+    ">= 6.3.0, <= 6.3.3",
+    "6.3.4"
+   ],
+   [
+    "vite",
+    ">= 6.2.0, <= 6.2.6",
+    "6.2.7"
+   ],
+   [
+    "vite",
+    ">= 6.0.0, <= 6.1.5",
+    "6.1.6"
+   ],
+   [
+    "vite",
+    ">= 5.0.0, <= 5.4.18",
+    "5.4.19"
+   ],
+   [
+    "vite",
+    "<= 4.5.13",
+    "4.5.14"
+   ]
+  ],
+  "summary": "Vite's server.fs.deny bypassed with /. for files under project root"
+ },
+ "GHSA-xcj6-pq6g-qj4x": {
+  "cve": "CVE-2025-31486",
+  "severity": "medium",
+  "cvss": 5.3,
+  "published": "2025-04-04",
+  "reviewed": true,
+  "ranges": [
+   [
+    "vite",
+    ">= 6.2.0, < 6.2.5",
+    "6.2.5"
+   ],
+   [
+    "vite",
+    ">= 6.1.0, < 6.1.4",
+    "6.1.4"
+   ],
+   [
+    "vite",
+    ">= 6.0.0, < 6.0.14",
+    "6.0.14"
+   ],
+   [
+    "vite",
+    ">= 5.0.0, < 5.4.17",
+    "5.4.17"
+   ],
+   [
+    "vite",
+    "< 4.5.12",
+    "4.5.12"
+   ]
+  ],
+  "summary": "Vite allows server.fs.deny to be bypassed with .svg or relative paths"
+ },
+ "GHSA-4r4m-qw57-chr8": {
+  "cve": "CVE-2025-31125",
+  "severity": "medium",
+  "cvss": 5.3,
+  "published": "2025-03-31",
+  "reviewed": true,
+  "ranges": [
+   [
+    "vite",
+    ">= 6.2.0, < 6.2.4",
+    "6.2.4"
+   ],
+   [
+    "vite",
+    ">= 6.1.0, < 6.1.3",
+    "6.1.3"
+   ],
+   [
+    "vite",
+    ">= 6.0.0, < 6.0.13",
+    "6.0.13"
+   ],
+   [
+    "vite",
+    ">= 5.0.0, < 5.4.16",
+    "5.4.16"
+   ],
+   [
+    "vite",
+    "< 4.5.11",
+    "4.5.11"
+   ]
+  ],
+  "summary": "Vite has a `server.fs.deny` bypassed for `inline` and `raw` with `?import` query"
+ },
+ "GHSA-9jrq-w75r-8gcw": {
+  "cve": "CVE-2026-112945",
+  "severity": "low",
+  "cvss": null,
+  "published": "2026-10-21",
+  "reviewed": true,
+  "ranges": [
+   [
+    "vite",
+    ">= 8.3.0, <= 8.3.2",
+    "8.3.3"
+   ],
+   [
+    "vite",
+    ">= 8.2.0, <= 8.2.3",
+    "8.2.4"
+   ],
+   [
+    "vite",
+    ">= 8.0.0, <= 8.1.5",
+    "8.1.6"
+   ],
+   [
+    "vite",
+    ">= 7.0.0, <= 7.3.6",
+    "7.3.7"
+   ],
+   [
+    "vite",
+    "<= 6.4.3",
+    "6.4.4"
+   ],
+   [
+    "vite-plus",
+    "<= 1.0.0",
+    "1.1.0"
+   ]
+  ],
+  "summary": "Vite: Cross origin script execution through Vite custom middleware"
+ },
+ "GHSA-rq7h-c2jc-7f22": {
+  "cve": "CVE-2026-112946",
+  "severity": "medium",
+  "cvss": null,
+  "published": "2026-10-21",
+  "reviewed": true,
+  "ranges": [
+   [
+    "vite",
+    ">= 8.3.0, <= 8.3.2",
+    "8.3.3"
+   ],
+   [
+    "vite",
+    ">= 8.2.0, <= 8.2.3",
+    "8.2.4"
+   ],
+   [
+    "vite",
+    ">= 8.0.0, <= 8.1.5",
+    "8.1.6"
+   ],
+   [
+    "vite",
+    ">= 7.0.0, <= 7.3.6",
+    "7.3.7"
+   ],
+   [
+    "vite",
+    "<= 6.4.3",
+    "6.4.4"
+   ],
+   [
+    "vite-plus",
+    "<= 1.0.0",
+    "1.1.0"
+   ]
+  ],
+  "summary": "Vite: Files outside `server.fs.allow` could be served when project paths match system paths on non-Windows machine"
+ },
+ "GHSA-g4jq-h2w9-997c": {
+  "cve": "CVE-2025-58751",
+  "severity": "low",
+  "cvss": null,
+  "published": "2025-09-09",
+  "reviewed": true,
+  "ranges": [
+   [
+    "vite",
+    ">= 7.1.0, <= 7.1.4",
+    "7.1.5"
+   ],
+   [
+    "vite",
+    ">= 7.0.0, <= 7.0.6",
+    "7.0.7"
+   ],
+   [
+    "vite",
+    ">= 6.0.0, <= 6.3.5",
+    "6.3.6"
+   ],
+   [
+    "vite",
+    "<= 5.4.19",
+    "5.4.20"
+   ]
+  ],
+  "summary": "Vite middleware may serve files starting with the same name with the public directory"
+ },
+ "GHSA-jqfw-vq24-v9c3": {
+  "cve": "CVE-2025-58752",
+  "severity": "low",
+  "cvss": null,
+  "published": "2025-09-09",
+  "reviewed": true,
+  "ranges": [
+   [
+    "vite",
+    ">= 7.1.0, <= 7.1.4",
+    "7.1.5"
+   ],
+   [
+    "vite",
+    ">= 7.0.0, <= 7.0.6",
+    "7.0.7"
+   ],
+   [
+    "vite",
+    ">= 6.0.0, <= 6.3.5",
+    "6.3.6"
+   ],
+   [
+    "vite",
+    "<= 5.4.19",
+    "5.4.20"
+   ]
+  ],
+  "summary": "Vite's `server.fs` settings were not applied to HTML files"
+ },
+ "GHSA-4w7w-66w2-5vf9": {
+  "cve": "CVE-2026-39365",
+  "severity": "medium",
+  "cvss": null,
+  "published": "2026-04-06",
+  "reviewed": true,
+  "ranges": [
+   [
+    "vite",
+    ">= 8.0.0, <= 8.0.4",
+    "8.0.5"
+   ],
+   [
+    "vite",
+    ">= 7.0.0, <= 7.3.1",
+    "7.3.2"
+   ],
+   [
+    "vite",
+    "<= 6.4.1",
+    "6.4.2"
+   ]
+  ],
+  "summary": "Vite Vulnerable to Path Traversal in Optimized Deps `.map` Handling"
+ },
+ "GHSA-v422-hmwv-36x6": {
+  "cve": "CVE-2026-12590",
+  "severity": "low",
+  "cvss": 3.7,
+  "published": "2026-07-20",
+  "reviewed": true,
+  "ranges": [
+   [
+    "body-parser",
+    "< 1.20.6",
+    "1.20.6"
+   ],
+   [
+    "body-parser",
+    ">= 2.0.0, < 2.3.0",
+    "2.3.0"
+   ]
+  ],
+  "summary": "body-parser vulnerable to denial of service when invalid limit value silently disables size enforcement"
+ },
+ "GHSA-27r3-jxmh-p828": {
+  "cve": "CVE-2026-111181",
+  "severity": "high",
+  "cvss": 7.5,
+  "published": "2026-10-23",
+  "reviewed": true,
+  "ranges": [
+   [
+    "body-parser",
+    ">= 2.0.0, < 2.4.0",
+    "2.4.0"
+   ],
+   [
+    "body-parser",
+    "< 1.20.9",
+    "1.20.9"
+   ]
+  ],
+  "summary": "body-parser vulnerable to Denial of Service via trailing bytes after a compressed request body"
+ },
+ "GHSA-37ch-88jc-xwx2": {
+  "cve": "CVE-2026-4867",
+  "severity": "high",
+  "cvss": 7.5,
+  "published": "2026-03-27",
+  "reviewed": true,
+  "ranges": [
+   [
+    "path-to-regexp",
+    "< 0.1.13",
+    "0.1.13"
+   ]
+  ],
+  "summary": "path-to-regexp vulnerable to Regular Expression Denial of Service via multiple route parameters"
+ },
+ "GHSA-q8mj-m7cp-5q26": {
+  "cve": "CVE-2026-8723",
+  "severity": "medium",
+  "cvss": 5.3,
+  "published": "2026-05-22",
+  "reviewed": true,
+  "ranges": [
+   [
+    "qs",
+    ">= 6.11.1, <= 6.15.1",
+    "6.15.2"
+   ]
+  ],
+  "summary": "qs has a remotely triggerable DoS: qs.stringify crashes with TypeError on null/undefined entries in comma-format arrays when encodeValuesOnly is set"
+ },
+ "GHSA-4mjr-xmp4-gh2g": {
+  "cve": "CVE-2026-82417",
+  "severity": "medium",
+  "cvss": 5.3,
+  "published": "2026-09-02",
+  "reviewed": true,
+  "ranges": [
+   [
+    "qs",
+    ">= 2.2.5, < 6.16.0",
+    "6.16.0"
+   ]
+  ],
+  "summary": "qs: Denial of Service via Attacker Controlled isBuffer"
+ },
+ "GHSA-w7fw-mjwx-w883": {
+  "cve": "CVE-2026-2391",
+  "severity": "low",
+  "cvss": 3.7,
+  "published": "2026-02-12",
+  "reviewed": true,
+  "ranges": [
+   [
+    "qs",
+    ">= 6.7.0, <= 6.14.1",
+    "6.14.2"
+   ]
+  ],
+  "summary": "qs's arrayLimit bypass in comma parsing allows denial of service"
+ },
+ "GHSA-6rw7-vpxm-498p": {
+  "cve": "CVE-2025-15284",
+  "severity": "medium",
+  "cvss": 3.7,
+  "published": "2025-12-30",
+  "reviewed": true,
+  "ranges": [
+   [
+    "qs",
+    "< 6.14.1",
+    "6.14.1"
+   ]
+  ],
+  "summary": "qs's arrayLimit bypass in its bracket notation allows DoS via memory exhaustion"
+ },
+ "GHSA-6pq8-jhm2-2vcw": {
+  "cve": "CVE-2026-110816",
+  "severity": "medium",
+  "cvss": 5.3,
+  "published": "2026-10-27",
+  "reviewed": true,
+  "ranges": [
+   [
+    "qs",
+    ">= 6.7.0, <= 6.16.0",
+    "6.16.1"
+   ]
+  ],
+  "summary": "qs : qs.stringify with arrayFormat 'comma' throws an uncaught TypeError on array elements carrying a non-callable own toString (DoS)"
+ },
+ "GHSA-28wg-ghj8-5hjv": {
+  "cve": "CVE-2026-67214",
+  "severity": "high",
+  "cvss": 5.9,
+  "published": "2026-07-29",
+  "reviewed": true,
+  "ranges": [
+   [
+    "nanoid",
+    "< 3.3.16",
+    "3.3.16"
+   ],
+   [
+    "nanoid",
+    ">= 4.0.0, < 5.1.16",
+    "5.1.16"
+   ]
+  ],
+  "summary": "nanoid: non-secure generators can loop indefinitely with negative size"
+ },
+ "GHSA-xwg4-73v4-xw9w": {
+  "cve": "CVE-2026-73086",
+  "severity": "high",
+  "cvss": 7.4,
+  "published": "2026-09-01",
+  "reviewed": true,
+  "ranges": [
+   [
+    "nanoid",
+    "< 3.3.12",
+    "3.3.12"
+   ],
+   [
+    "nanoid",
+    ">= 4.0.0, < 5.1.11",
+    "5.1.11"
+   ]
+  ],
+  "summary": "nanoid: Integer Overflow or Wraparound"
+ },
+ "GHSA-58qx-3vcg-4xpx": {
+  "cve": "CVE-2026-45736",
+  "severity": "medium",
+  "cvss": 4.4,
+  "published": "2026-05-18",
+  "reviewed": true,
+  "ranges": [
+   [
+    "ws",
+    ">= 8.0.0, < 8.20.1",
+    "8.20.1"
+   ]
+  ],
+  "summary": "ws: Uninitialized memory disclosure"
+ },
+ "GHSA-px8p-9vwx-vf98": {
+  "cve": "CVE-2026-45820",
+  "severity": "medium",
+  "cvss": 7.5,
+  "published": "2026-07-22",
+  "reviewed": true,
+  "ranges": [
+   [
+    "fflate",
+    ">= 0.4.5, < 0.4.9",
+    "0.4.9"
+   ],
+   [
+    "fflate",
+    ">= 0.5.0, < 0.5.4",
+    "0.5.4"
+   ],
+   [
+    "fflate",
+    ">= 0.6.0, < 0.6.11",
+    "0.6.11"
+   ],
+   [
+    "fflate",
+    ">= 0.7.0, < 0.7.5",
+    "0.7.5"
+   ],
+   [
+    "fflate",
+    ">= 0.8.0, < 0.8.3",
+    "0.8.3"
+   ]
+  ],
+  "summary": "fflate unzipSync can enter an infinite loop when parsing malformed ZIP64 archives"
+ },
+ "GHSA-968p-4wvh-cqc8": {
+  "cve": "CVE-2025-27789",
+  "severity": "medium",
+  "cvss": 6.2,
+  "published": "2025-03-11",
+  "reviewed": true,
+  "ranges": [
+   [
+    "@babel/helpers",
+    "< 7.26.10",
+    "7.26.10"
+   ],
+   [
+    "@babel/runtime",
+    "< 7.26.10",
+    "7.26.10"
+   ],
+   [
+    "@babel/runtime-corejs2",
+    "< 7.26.10",
+    "7.26.10"
+   ],
+   [
+    "@babel/runtime-corejs3",
+    "< 7.26.10",
+    "7.26.10"
+   ],
+   [
+    "@babel/helpers",
+    ">= 8.0.0-alpha.0, < 8.0.0-alpha.16",
+    "8.0.0-alpha.17"
+   ],
+   [
+    "@babel/runtime",
+    ">= 8.0.0-alpha.0, < 8.0.0-alpha.16",
+    "8.0.0-alpha.17"
+   ],
+   [
+    "@babel/runtime-corejs2",
+    ">= 8.0.0-alpha.0, < 8.0.0-alpha.16",
+    "8.0.0-alpha.17"
+   ],
+   [
+    "@babel/runtime-corejs3",
+    ">= 8.0.0-alpha.0, < 8.0.0-alpha.16",
+    "8.0.0-alpha.17"
+   ]
+  ],
+  "summary": "Babel has inefficient RegExp complexity in generated code with .replace when transpiling named capturing groups"
+ },
+ "GHSA-mw96-cpmx-2vgc": {
+  "cve": "CVE-2026-27606",
+  "severity": "high",
+  "cvss": null,
+  "published": "2026-02-25",
+  "reviewed": true,
+  "ranges": [
+   [
+    "rollup",
+    "< 2.80.0",
+    "2.80.0"
+   ],
+   [
+    "rollup",
+    ">= 3.0.0, < 3.30.0",
+    "3.30.0"
+   ],
+   [
+    "rollup",
+    ">= 4.0.0, < 4.59.0",
+    "4.59.0"
+   ]
+  ],
+  "summary": "Rollup 4 has Arbitrary File Write via Path Traversal"
+ },
+ "GHSA-gpj5-g38j-94v9": {
+  "cve": "CVE-2026-39356",
+  "severity": "high",
+  "cvss": 7.5,
+  "published": "2026-04-08",
+  "reviewed": true,
+  "ranges": [
+   [
+    "drizzle-orm",
+    "< 0.45.2",
+    "0.45.2"
+   ],
+   [
+    "drizzle-orm",
+    ">= 1.0.0-beta.2, < 1.0.0-beta.20",
+    "1.0.0-beta.20"
+   ]
+  ],
+  "summary": "Drizzle ORM has SQL injection via improperly escaped SQL identifiers"
+ }
+}

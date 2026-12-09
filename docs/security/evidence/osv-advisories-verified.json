@@ -1,0 +1,1978 @@
+{
+ "GHSA-23c5-xmqv-rm74": {
+  "cve": [
+   "CVE-2026-27904"
+  ],
+  "cvss": [
+   "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+  ],
+  "fixed": [
+   "10.2.3",
+   "3.1.4",
+   "4.2.5",
+   "5.1.8",
+   "6.2.2",
+   "7.4.8",
+   "8.0.6",
+   "9.0.7"
+  ],
+  "modified": "2026-09-10",
+  "packages": [
+   "minimatch@9.0.5"
+  ],
+  "published": "2026-02-26",
+  "severity": "HIGH",
+  "summary": "minimatch ReDoS: nested *() extglobs generate catastrophically backtracking regular expressions",
+  "withdrawn": null
+ },
+ "GHSA-27p8-2357-5qqv": {
+  "cve": [
+   "CVE-2026-83608"
+  ],
+  "cvss": [
+   "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N"
+  ],
+  "fixed": [
+   "0.8.15",
+   "0.9.12"
+  ],
+  "modified": "2026-09-08",
+  "packages": [
+   "@xmldom/xmldom@0.8.10"
+  ],
+  "published": "2026-09-08",
+  "severity": "HIGH",
+  "summary": "xmldom: DocType `name` Injection Bypasses requireWellFormed",
+  "withdrawn": null
+ },
+ "GHSA-27r3-jxmh-p828": {
+  "cve": [
+   "CVE-2026-111181"
+  ],
+  "cvss": [
+   "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+  ],
+  "fixed": [
+   "1.20.9",
+   "2.4.0"
+  ],
+  "modified": "2026-10-23",
+  "packages": [
+   "body-parser@1.20.3"
+  ],
+  "published": "2026-10-23",
+  "severity": "HIGH",
+  "summary": "body-parser vulnerable to Denial of Service via trailing bytes after a compressed request body",
+  "withdrawn": null
+ },
+ "GHSA-28wg-ghj8-5hjv": {
+  "cve": [
+   "CVE-2026-67214"
+  ],
+  "cvss": [
+   "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H"
+  ],
+  "fixed": [
+   "3.3.16",
+   "5.1.16"
+  ],
+  "modified": "2026-09-10",
+  "packages": [
+   "nanoid@3.3.8"
+  ],
+  "published": "2026-07-29",
+  "severity": "HIGH",
+  "summary": "nanoid: non-secure generators can loop indefinitely with negative size",
+  "withdrawn": null
+ },
+ "GHSA-2j2x-hqr9-3h42": {
+  "cve": [
+   "CVE-2026-40181"
+  ],
+  "cvss": [
+   "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:U"
+  ],
+  "fixed": [
+   "1.23.3",
+   "6.30.4",
+   "7.14.1"
+  ],
+  "modified": "2026-09-10",
+  "packages": [
+   "@remix-run/router@1.23.0",
+   "react-router@6.30.0"
+  ],
+  "published": "2026-06-03",
+  "severity": "MODERATE",
+  "summary": "React Router's same-origin redirect with path starting // causes open redirect via protocol-relative URL reinterpretation",
+  "withdrawn": null
+ },
+ "GHSA-2v35-w6hq-6mfw": {
+  "cve": [
+   "CVE-2026-41673"
+  ],
+  "cvss": [
+   "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N"
+  ],
+  "fixed": [
+   "0.8.13",
+   "0.9.10"
+  ],
+  "modified": "2026-09-10",
+  "packages": [
+   "@xmldom/xmldom@0.8.10"
+  ],
+  "published": "2026-04-22",
+  "severity": "HIGH",
+  "summary": "xmldom: Uncontrolled recursion in XML serialization leads to DoS",
+  "withdrawn": null
+ },
+ "GHSA-2v37-7h3g-55p8": {
+  "cve": [
+   "CVE-2026-67213"
+  ],
+  "cvss": [
+   "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H"
+  ],
+  "fixed": [
+   "3.3.18",
+   "5.1.6"
+  ],
+  "modified": "2026-09-10",
+  "packages": [
+   "nanoid@3.3.8"
+  ],
+  "published": "2026-07-29",
+  "severity": "HIGH",
+  "summary": "nanoid: custom generators can loop indefinitely when size is zero",
+  "withdrawn": null
+ },
+ "GHSA-2w69-qvjg-hvjx": {
+  "cve": [
+   "CVE-2026-22029"
+  ],
+  "cvss": [
+   "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:N"
+  ],
+  "fixed": [
+   "1.23.2",
+   "7.12.0"
+  ],
+  "modified": "2026-02-03",
+  "packages": [
+   "@remix-run/router@1.23.0"
+  ],
+  "published": "2026-01-08",
+  "severity": "HIGH",
+  "summary": "React Router vulnerable to XSS via Open Redirects",
+  "withdrawn": null
+ },
+ "GHSA-337j-9hxr-rhxg": {
+  "cve": [
+   "CVE-2026-53666"
+  ],
+  "cvss": [
+   "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+  ],
+  "fixed": [
+   "7.18.0"
+  ],
+  "modified": "2026-09-10",
+  "packages": [
+   "react-router@6.30.0"
+  ],
+  "published": "2026-07-23",
+  "severity": "MODERATE",
+  "summary": "React Router: Arbitrary Constructor Injection via deserializeErrors() in React Router SSR Hydration",
+  "withdrawn": null
+ },
+ "GHSA-356w-63v5-8wf4": {
+  "cve": [
+   "CVE-2025-32395"
+  ],
+  "cvss": [
+   "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N"
+  ],
+  "fixed": [
+   "4.5.13",
+   "5.4.18",
+   "6.0.15",
+   "6.1.5",
+   "6.2.6"
+  ],
+  "modified": "2026-09-10",
+  "packages": [
+   "vite@5.4.14"
+  ],
+  "published": "2025-04-11",
+  "severity": "MODERATE",
+  "summary": "Vite has an `server.fs.deny` bypass with an invalid `request-target`",
+  "withdrawn": null
+ },
+ "GHSA-37ch-88jc-xwx2": {
+  "cve": [
+   "CVE-2024-45296",
+   "CVE-2026-4867"
+  ],
+  "cvss": [
+   "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+  ],
+  "fixed": [
+   "0.1.13"
+  ],
+  "modified": "2026-09-10",
+  "packages": [
+   "path-to-regexp@0.1.12"
+  ],
+  "published": "2026-03-27",
+  "severity": "HIGH",
+  "summary": "path-to-regexp vulnerable to Regular Expression Denial of Service via multiple route parameters",
+  "withdrawn": null
+ },
+ "GHSA-37g9-w4hg-h9qr": {
+  "cve": [
+   "CVE-2026-140009"
+  ],
+  "cvss": [
+   "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+  ],
+  "fixed": [
+   "5.2.8",
+   "6.2.7",
+   "7.5.14",
+   "8.23.0"
+  ],
+  "modified": "2026-12-01",
+  "packages": [
+   "ws@8.18.0"
+  ],
+  "published": "2026-12-01",
+  "severity": "HIGH",
+  "summary": "ws: Memory exhaustion DoS via unbounded automatic pong responses",
+  "withdrawn": null
+ },
+ "GHSA-3g3m-2fjr-6pw4": {
+  "cve": [
+   "CVE-2026-118773"
+  ],
+  "cvss": [
+   "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N"
+  ],
+  "fixed": [
+   "13.0.7",
+   "14.0.2"
+  ],
+  "modified": "2026-11-30",
+  "packages": [
+   "glob@10.4.5"
+  ],
+  "published": "2026-10-30",
+  "severity": "MODERATE",
+  "summary": "Glob: AbortSignal cancellation bypass allows post-timeout filesystem traversal",
+  "withdrawn": null
+ },
+ "GHSA-3jxr-9vmj-r5cp": {
+  "cve": [
+   "CVE-2026-13149"
+  ],
+  "cvss": [
+   "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+  ],
+  "fixed": [
+   "1.1.16",
+   "2.1.2",
+   "5.0.7"
+  ],
+  "modified": "2026-09-10",
+  "packages": [
+   "brace-expansion@2.0.1"
+  ],
+  "published": "2026-07-20",
+  "severity": "HIGH",
+  "summary": "brace-expansion: DoS via exponential-time expansion of consecutive non-expanding {} groups",
+  "withdrawn": null
+ },
+ "GHSA-3ppc-4f35-3m26": {
+  "cve": [
+   "CVE-2026-26996"
+  ],
+  "cvss": [
+   "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N"
+  ],
+  "fixed": [
+   "10.2.1",
+   "3.1.3",
+   "4.2.4",
+   "5.1.7",
+   "6.2.1",
+   "7.4.7",
+   "8.0.5",
+   "9.0.6"
+  ],
+  "modified": "2026-09-10",
+  "packages": [
+   "minimatch@9.0.5"
+  ],
+  "published": "2026-02-18",
+  "severity": "HIGH",
+  "summary": "minimatch has a ReDoS via repeated wildcards with non-matching literal in pattern",
+  "withdrawn": null
+ },
+ "GHSA-3v7f-55p6-f55p": {
+  "cve": [
+   "CVE-2026-33672"
+  ],
+  "cvss": [
+   "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N"
+  ],
+  "fixed": [
+   "2.3.2",
+   "3.0.2",
+   "4.0.4"
+  ],
+  "modified": "2026-09-10",
+  "packages": [
+   "picomatch@2.3.1",
+   "picomatch@4.0.2"
+  ],
+  "published": "2026-03-25",
+  "severity": "MODERATE",
+  "summary": "Picomatch: Method Injection in POSIX Character Classes causes incorrect Glob Matching",
+  "withdrawn": null
+ },
+ "GHSA-48c2-rrv3-qjmp": {
+  "cve": [
+   "CVE-2026-33532"
+  ],
+  "cvss": [
+   "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L"
+  ],
+  "fixed": [
+   "1.10.3",
+   "2.8.3"
+  ],
+  "modified": "2026-09-10",
+  "packages": [
+   "yaml@2.6.0"
+  ],
+  "published": "2026-03-25",
+  "severity": "MODERATE",
+  "summary": "yaml is vulnerable to Stack Overflow via deeply nested YAML collections",
+  "withdrawn": null
+ },
+ "GHSA-4mjr-xmp4-gh2g": {
+  "cve": [
+   "CVE-2026-82417"
+  ],
+  "cvss": [
+   "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+  ],
+  "fixed": [
+   "6.16.0"
+  ],
+  "modified": "2026-09-10",
+  "packages": [
+   "qs@6.13.0"
+  ],
+  "published": "2026-09-02",
+  "severity": "MODERATE",
+  "summary": "qs: Denial of Service via Attacker Controlled isBuffer",
+  "withdrawn": null
+ },
+ "GHSA-4r4m-qw57-chr8": {
+  "cve": [
+   "CVE-2025-31125"
+  ],
+  "cvss": [
+   "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:N/A:N"
+  ],
+  "fixed": [
+   "4.5.11",
+   "5.4.16",
+   "6.0.13",
+   "6.1.3",
+   "6.2.4"
+  ],
+  "modified": "2026-09-10",
+  "packages": [
+   "vite@5.4.14"
+  ],
+  "published": "2025-03-31",
+  "severity": "MODERATE",
+  "summary": "Vite has a `server.fs.deny` bypassed for `inline` and `raw` with `?import` query",
+  "withdrawn": null
+ },
+ "GHSA-4w3w-2rp5-g8jm": {
+  "cve": [
+   "CVE-2026-83605"
+  ],
+  "cvss": [
+   "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N"
+  ],
+  "fixed": [
+   "0.8.14",
+   "0.9.11"
+  ],
+  "modified": "2026-09-08",
+  "packages": [
+   "@xmldom/xmldom@0.8.10"
+  ],
+  "published": "2026-09-08",
+  "severity": "HIGH",
+  "summary": "xmldom: Attribute name injection via setAttribute() bypasses requireWellFormed",
+  "withdrawn": null
+ },
+ "GHSA-4w7w-66w2-5vf9": {
+  "cve": [
+   "CVE-2026-39365"
+  ],
+  "cvss": [
+   "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N"
+  ],
+  "fixed": [
+   "6.4.2",
+   "7.3.2",
+   "8.0.5"
+  ],
+  "modified": "2026-09-10",
+  "packages": [
+   "vite@5.4.14"
+  ],
+  "published": "2026-04-06",
+  "severity": "MODERATE",
+  "summary": "Vite Vulnerable to Path Traversal in Optimized Deps `.map` Handling",
+  "withdrawn": null
+ },
+ "GHSA-4x5r-pxfx-6jf8": {
+  "cve": [
+   "CVE-2026-49356"
+  ],
+  "cvss": [
+   "CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:C/C:L/I:N/A:N"
+  ],
+  "fixed": [
+   "7.29.6",
+   "8.0.0-rc.6"
+  ],
+  "modified": "2026-09-10",
+  "packages": [
+   "@babel/core@7.26.0"
+  ],
+  "published": "2026-06-15",
+  "severity": "LOW",
+  "summary": "@babel/core: Arbitrary File Read via sourceMappingURL Comment",
+  "withdrawn": null
+ },
+ "GHSA-587h-7wmj-h5pm": {
+  "cve": [
+   "CVE-2026-112942"
+  ],
+  "cvss": [
+   "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+  ],
+  "fixed": [
+   "1.1.0",
+   "2.14.2",
+   "6.4.4",
+   "7.3.7",
+   "8.1.6",
+   "8.2.4",
+   "8.3.3"
+  ],
+  "modified": "2026-10-20",
+  "packages": [
+   "vite@5.4.14"
+  ],
+  "published": "2026-10-20",
+  "severity": "HIGH",
+  "summary": "launch-editor: `fs.existsSync()` existence check can be bypassed on Windows",
+  "withdrawn": null
+ },
+ "GHSA-58qx-3vcg-4xpx": {
+  "cve": [
+   "CVE-2026-45736"
+  ],
+  "cvss": [
+   "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:H/I:N/A:N"
+  ],
+  "fixed": [
+   "8.20.1"
+  ],
+  "modified": "2026-09-10",
+  "packages": [
+   "ws@8.18.0"
+  ],
+  "published": "2026-05-18",
+  "severity": "MODERATE",
+  "summary": "ws: Uninitialized memory disclosure",
+  "withdrawn": null
+ },
+ "GHSA-5j98-mcp5-4vw2": {
+  "cve": [
+   "CVE-2025-64756"
+  ],
+  "cvss": [
+   "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H"
+  ],
+  "fixed": [
+   "10.5.0",
+   "11.1.0"
+  ],
+  "modified": "2026-09-10",
+  "packages": [
+   "glob@10.4.5"
+  ],
+  "published": "2025-11-17",
+  "severity": "HIGH",
+  "summary": "glob CLI: Command injection via -c/--cmd executes matches with shell:true",
+  "withdrawn": null
+ },
+ "GHSA-67mh-4wv8-2f99": {
+  "cve": [],
+  "cvss": [
+   "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:N/A:N"
+  ],
+  "fixed": [
+   "0.25.0"
+  ],
+  "modified": "2026-09-10",
+  "packages": [
+   "esbuild@0.18.20",
+   "esbuild@0.19.12",
+   "esbuild@0.21.5",
+   "esbuild@0.23.1"
+  ],
+  "published": "2025-02-10",
+  "severity": "MODERATE",
+  "summary": "esbuild enables any website to send any requests to the development server and read the response",
+  "withdrawn": null
+ },
+ "GHSA-68fv-2mgg-jv7q": {
+  "cve": [
+   "CVE-2026-93749"
+  ],
+  "cvss": [
+   "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+  ],
+  "fixed": [
+   "1.2.2"
+  ],
+  "modified": "2026-10-05",
+  "packages": [
+   "source-map-js@1.2.1"
+  ],
+  "published": "2026-09-18",
+  "severity": "HIGH",
+  "summary": "source-map-js allows event-loop denial of service through indexed source-map section offsets",
+  "withdrawn": null
+ },
+ "GHSA-698v-4r3x-3vcv": {
+  "cve": [
+   "CVE-2026-112943"
+  ],
+  "cvss": [
+   "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N"
+  ],
+  "fixed": [
+   "1.1.0",
+   "2.14.2",
+   "6.4.4",
+   "7.3.7",
+   "8.1.6",
+   "8.2.4",
+   "8.3.3"
+  ],
+  "modified": "2026-10-20",
+  "packages": [
+   "vite@5.4.14"
+  ],
+  "published": "2026-10-20",
+  "severity": "MODERATE",
+  "summary": "launch-editor: escapeCmdArgs() omits % escaping on Windows",
+  "withdrawn": null
+ },
+ "GHSA-6g55-p6wh-862q": {
+  "cve": [
+   "CVE-2026-45623"
+  ],
+  "cvss": [
+   "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+  ],
+  "fixed": [
+   "8.5.12"
+  ],
+  "modified": "2026-09-10",
+  "packages": [
+   "postcss@8.4.47"
+  ],
+  "published": "2026-07-23",
+  "severity": "HIGH",
+  "summary": "PostCSS: Arbitrary file read and information disclosure via attacker-controlled sourceMappingURL in CSS comments",
+  "withdrawn": null
+ },
+ "GHSA-6gmq-8vp8-gcm6": {
+  "cve": [
+   "CVE-2026-83610"
+  ],
+  "cvss": [
+   "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N"
+  ],
+  "fixed": [
+   "0.8.15",
+   "0.9.12"
+  ],
+  "modified": "2026-09-10",
+  "packages": [
+   "@xmldom/xmldom@0.8.10"
+  ],
+  "published": "2026-09-02",
+  "severity": "MODERATE",
+  "summary": "xmldom: XML fragment injection via invalid EntityReference.nodeName during requireWellFormed serialization",
+  "withdrawn": null
+ },
+ "GHSA-6h8r-xr42-gp59": {
+  "cve": [
+   "CVE-2026-83611"
+  ],
+  "cvss": [
+   "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N"
+  ],
+  "fixed": [
+   "0.8.15",
+   "0.9.12"
+  ],
+  "modified": "2026-09-08",
+  "packages": [
+   "@xmldom/xmldom@0.8.10"
+  ],
+  "published": "2026-09-08",
+  "severity": "MODERATE",
+  "summary": "xmldom: Parser silently accepts a not-well-formed end tag whose name is followed by a line break and trailing content",
+  "withdrawn": null
+ },
+ "GHSA-6j4f-fj2g-mc7p": {
+  "cve": [
+   "CVE-2026-102276"
+  ],
+  "cvss": [
+   "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+  ],
+  "fixed": [
+   "1.1.19",
+   "2.1.5",
+   "3.0.7",
+   "5.0.10"
+  ],
+  "modified": "2026-09-30",
+  "packages": [
+   "brace-expansion@2.0.1"
+  ],
+  "published": "2026-09-29",
+  "severity": "HIGH",
+  "summary": "brace-expansion: DoS via uncontrolled recursion in parseCommaParts causing stack exhaustion",
+  "withdrawn": null
+ },
+ "GHSA-6pq8-jhm2-2vcw": {
+  "cve": [
+   "CVE-2026-110816"
+  ],
+  "cvss": [
+   "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+  ],
+  "fixed": [
+   "6.16.1"
+  ],
+  "modified": "2026-10-27",
+  "packages": [
+   "qs@6.13.0"
+  ],
+  "published": "2026-10-27",
+  "severity": "MODERATE",
+  "summary": "qs : qs.stringify with arrayFormat 'comma' throws an uncaught TypeError on array elements carrying a non-callable own toString (DoS)",
+  "withdrawn": null
+ },
+ "GHSA-6rw7-vpxm-498p": {
+  "cve": [
+   "CVE-2025-15284"
+  ],
+  "cvss": [
+   "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L"
+  ],
+  "fixed": [
+   "6.14.1"
+  ],
+  "modified": "2026-09-10",
+  "packages": [
+   "qs@6.13.0"
+  ],
+  "published": "2025-12-30",
+  "severity": "MODERATE",
+  "summary": "qs's arrayLimit bypass in its bracket notation allows DoS via memory exhaustion",
+  "withdrawn": null
+ },
+ "GHSA-73wf-gq98-2v4g": {
+  "cve": [
+   "CVE-2026-73088"
+  ],
+  "cvss": [
+   "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+  ],
+  "fixed": [
+   "4.28.7"
+  ],
+  "modified": "2026-09-10",
+  "packages": [
+   "browserslist@4.24.2"
+  ],
+  "published": "2026-09-01",
+  "severity": "HIGH",
+  "summary": "Browserslist: Uncaught crash / prototype write via untrusted browserslist-stats.json custom stats (normalizeStats)",
+  "withdrawn": null
+ },
+ "GHSA-76c9-3jph-rj3q": {
+  "cve": [
+   "CVE-2025-7339"
+  ],
+  "cvss": [
+   "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:L/I:L/A:N"
+  ],
+  "fixed": [
+   "1.1.0"
+  ],
+  "modified": "2026-09-10",
+  "packages": [
+   "on-headers@1.0.2"
+  ],
+  "published": "2025-07-17",
+  "severity": "LOW",
+  "summary": "on-headers is vulnerable to http response header manipulation",
+  "withdrawn": null
+ },
+ "GHSA-7m2v-44vx-v55w": {
+  "cve": [
+   "CVE-2026-139997"
+  ],
+  "cvss": [
+   "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N"
+  ],
+  "fixed": [
+   "7.18.3",
+   "8.3.1"
+  ],
+  "modified": "2026-12-01",
+  "packages": [
+   "react-router@6.30.0"
+  ],
+  "published": "2026-12-01",
+  "severity": "MODERATE",
+  "summary": "React Router: Open redirect via tab character in redirect() paths \u2014 bypass of the CVE-2026-53669 / CVE-2026-40181 normalization",
+  "withdrawn": null
+ },
+ "GHSA-7r86-cg39-jmmj": {
+  "cve": [
+   "CVE-2026-27903"
+  ],
+  "cvss": [
+   "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+  ],
+  "fixed": [
+   "10.2.3",
+   "3.1.3",
+   "4.2.5",
+   "5.1.8",
+   "6.2.2",
+   "7.4.8",
+   "8.0.6",
+   "9.0.7"
+  ],
+  "modified": "2026-09-10",
+  "packages": [
+   "minimatch@9.0.5"
+  ],
+  "published": "2026-02-26",
+  "severity": "HIGH",
+  "summary": "minimatch has ReDoS: matchOne() combinatorial backtracking via multiple non-adjacent GLOBSTAR segments",
+  "withdrawn": null
+ },
+ "GHSA-8344-3jmq-59r6": {
+  "cve": [
+   "CVE-2026-83613"
+  ],
+  "cvss": [
+   "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N"
+  ],
+  "fixed": [
+   "0.8.15",
+   "0.9.12"
+  ],
+  "modified": "2026-09-08",
+  "packages": [
+   "@xmldom/xmldom@0.8.10"
+  ],
+  "published": "2026-09-08",
+  "severity": "HIGH",
+  "summary": "xmldom: Quadratic-time attribute deduplication",
+  "withdrawn": null
+ },
+ "GHSA-859w-5945-r5v3": {
+  "cve": [
+   "CVE-2025-46565"
+  ],
+  "cvss": [
+   "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N"
+  ],
+  "fixed": [
+   "4.5.14",
+   "5.4.19",
+   "6.1.6",
+   "6.2.7",
+   "6.3.4"
+  ],
+  "modified": "2026-09-10",
+  "packages": [
+   "vite@5.4.14"
+  ],
+  "published": "2025-04-30",
+  "severity": "MODERATE",
+  "summary": "Vite's server.fs.deny bypassed with /. for files under project root",
+  "withdrawn": null
+ },
+ "GHSA-93m4-6634-74q7": {
+  "cve": [
+   "CVE-2025-62522"
+  ],
+  "cvss": [
+   "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N"
+  ],
+  "fixed": [
+   "5.4.21",
+   "6.4.1",
+   "7.0.8",
+   "7.1.11"
+  ],
+  "modified": "2026-09-10",
+  "packages": [
+   "vite@5.4.14"
+  ],
+  "published": "2025-10-20",
+  "severity": "MODERATE",
+  "summary": "vite allows server.fs.deny bypass via backslash on Windows",
+  "withdrawn": null
+ },
+ "GHSA-93r5-fhx6-vmg9": {
+  "cve": [
+   "CVE-2026-83614"
+  ],
+  "cvss": [
+   "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N"
+  ],
+  "fixed": [
+   "0.8.15",
+   "0.9.12"
+  ],
+  "modified": "2026-09-08",
+  "packages": [
+   "@xmldom/xmldom@0.8.10"
+  ],
+  "published": "2026-09-08",
+  "severity": "HIGH",
+  "summary": "xmldom: Quadratic-time parsing via the malformed-input recovery path \u2014 `parseElementStartPart` re-scan and `normalize()` adjacent-text merge",
+  "withdrawn": null
+ },
+ "GHSA-965w-775f-mr7g": {
+  "cve": [
+   "CVE-2026-83615"
+  ],
+  "cvss": [
+   "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N"
+  ],
+  "fixed": [
+   "0.8.15",
+   "0.9.12"
+  ],
+  "modified": "2026-09-08",
+  "packages": [
+   "@xmldom/xmldom@0.8.10"
+  ],
+  "published": "2026-09-08",
+  "severity": "HIGH",
+  "summary": "xmldom: Quadratic-memory consumption",
+  "withdrawn": null
+ },
+ "GHSA-968p-4wvh-cqc8": {
+  "cve": [
+   "CVE-2025-27789"
+  ],
+  "cvss": [
+   "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+  ],
+  "fixed": [
+   "7.26.10",
+   "8.0.0-alpha.17"
+  ],
+  "modified": "2026-09-10",
+  "packages": [
+   "@babel/helpers@7.26.0",
+   "@babel/runtime@7.26.0"
+  ],
+  "published": "2025-03-11",
+  "severity": "MODERATE",
+  "summary": "Babel has inefficient RegExp complexity in generated code with .replace when transpiling named capturing groups",
+  "withdrawn": null
+ },
+ "GHSA-96hv-2xvq-fx4p": {
+  "cve": [
+   "CVE-2026-48779"
+  ],
+  "cvss": [
+   "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+  ],
+  "fixed": [
+   "5.2.5",
+   "6.2.4",
+   "7.5.11",
+   "8.21.0"
+  ],
+  "modified": "2026-09-10",
+  "packages": [
+   "ws@8.18.0"
+  ],
+  "published": "2026-06-15",
+  "severity": "HIGH",
+  "summary": "ws: Memory exhaustion DoS from tiny fragments and data chunks",
+  "withdrawn": null
+ },
+ "GHSA-9jcx-v3wj-wh4m": {
+  "cve": [
+   "CVE-2025-68470"
+  ],
+  "cvss": [
+   "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N"
+  ],
+  "fixed": [
+   "6.30.2",
+   "7.9.6"
+  ],
+  "modified": "2026-02-03",
+  "packages": [
+   "react-router@6.30.0"
+  ],
+  "published": "2026-01-08",
+  "severity": "MODERATE",
+  "summary": "React Router has unexpected external redirect via untrusted paths",
+  "withdrawn": null
+ },
+ "GHSA-9jrq-w75r-8gcw": {
+  "cve": [
+   "CVE-2026-112945"
+  ],
+  "cvss": [
+   "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:A/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N"
+  ],
+  "fixed": [
+   "1.1.0",
+   "6.4.4",
+   "7.3.7",
+   "8.1.6",
+   "8.2.4",
+   "8.3.3"
+  ],
+  "modified": "2026-10-21",
+  "packages": [
+   "vite@5.4.14"
+  ],
+  "published": "2026-10-21",
+  "severity": "LOW",
+  "summary": "Vite: Cross origin script execution through Vite custom middleware",
+  "withdrawn": null
+ },
+ "GHSA-c2c7-rcm5-vvqj": {
+  "cve": [
+   "CVE-2026-33671"
+  ],
+  "cvss": [
+   "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+  ],
+  "fixed": [
+   "2.3.2",
+   "3.0.2",
+   "4.0.4"
+  ],
+  "modified": "2026-09-10",
+  "packages": [
+   "picomatch@2.3.1",
+   "picomatch@4.0.2"
+  ],
+  "published": "2026-03-25",
+  "severity": "HIGH",
+  "summary": "Picomatch has a ReDoS vulnerability via extglob quantifiers",
+  "withdrawn": null
+ },
+ "GHSA-c6wh-w8c3-cv3g": {
+  "cve": [
+   "CVE-2026-144291"
+  ],
+  "cvss": [
+   "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N"
+  ],
+  "fixed": [
+   "14.0.6"
+  ],
+  "modified": "2026-12-05",
+  "packages": [
+   "glob@10.4.5"
+  ],
+  "published": "2026-12-04",
+  "severity": "MODERATE",
+  "summary": "Glob: Absolute `ignore` pattern silently bypassed when `root`/`cwd` path contains braces",
+  "withdrawn": null
+ },
+ "GHSA-c7q8-3ch8-vqpv": {
+  "cve": [
+   "CVE-2026-83616"
+  ],
+  "cvss": [
+   "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N"
+  ],
+  "fixed": [
+   "0.8.15",
+   "0.9.12"
+  ],
+  "modified": "2026-09-08",
+  "packages": [
+   "@xmldom/xmldom@0.8.10"
+  ],
+  "published": "2026-09-08",
+  "severity": "HIGH",
+  "summary": "xmldom: Processing Instruction Target Injection Bypasses requireWellFormed",
+  "withdrawn": null
+ },
+ "GHSA-c83g-rgw3-j3cx": {
+  "cve": [
+   "CVE-2026-73089"
+  ],
+  "cvss": [
+   "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+  ],
+  "fixed": [
+   "4.28.7"
+  ],
+  "modified": "2026-09-10",
+  "packages": [
+   "browserslist@4.24.2"
+  ],
+  "published": "2026-09-01",
+  "severity": "HIGH",
+  "summary": "Browserslist: Unbounded memory growth (no cache eviction) via distinct query results, leading to eventual OOM",
+  "withdrawn": null
+ },
+ "GHSA-c859-jr93-m5j4": {
+  "cve": [
+   "CVE-2026-140006"
+  ],
+  "cvss": [
+   "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N"
+  ],
+  "fixed": [
+   "11.0.8"
+  ],
+  "modified": "2026-12-01",
+  "packages": [
+   "minimatch@9.0.5"
+  ],
+  "published": "2026-12-01",
+  "severity": "MODERATE",
+  "summary": "minimatch: minimatch.escape() output matches more or less than the literal input",
+  "withdrawn": null
+ },
+ "GHSA-f6ww-3ggp-fr8h": {
+  "cve": [
+   "CVE-2026-41674"
+  ],
+  "cvss": [
+   "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N"
+  ],
+  "fixed": [
+   "0.8.13",
+   "0.9.10"
+  ],
+  "modified": "2026-09-10",
+  "packages": [
+   "@xmldom/xmldom@0.8.10"
+  ],
+  "published": "2026-04-22",
+  "severity": "HIGH",
+  "summary": "xmldom has XML injection through unvalidated DocumentType serialization",
+  "withdrawn": null
+ },
+ "GHSA-f886-m6hf-6m8v": {
+  "cve": [
+   "CVE-2026-33750"
+  ],
+  "cvss": [
+   "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H"
+  ],
+  "fixed": [
+   "1.1.13",
+   "2.0.3",
+   "3.0.2",
+   "5.0.5"
+  ],
+  "modified": "2026-09-10",
+  "packages": [
+   "brace-expansion@2.0.1"
+  ],
+  "published": "2026-03-26",
+  "severity": "MODERATE",
+  "summary": "brace-expansion: Zero-step sequence causes process hang and memory exhaustion",
+  "withdrawn": null
+ },
+ "GHSA-fx2h-pf6j-xcff": {
+  "cve": [
+   "CVE-2026-53571"
+  ],
+  "cvss": [
+   "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:H/SI:N/SA:N"
+  ],
+  "fixed": [
+   "0.1.24",
+   "6.4.3",
+   "7.3.5",
+   "8.0.16"
+  ],
+  "modified": "2026-10-27",
+  "packages": [
+   "vite@5.4.14"
+  ],
+  "published": "2026-06-15",
+  "severity": "MODERATE",
+  "summary": "vite: `server.fs.deny` bypass on Windows alternate paths",
+  "withdrawn": null
+ },
+ "GHSA-fxqj-rqcc-2cmp": {
+  "cve": [
+   "CVE-2026-69153"
+  ],
+  "cvss": [
+   "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N"
+  ],
+  "fixed": [
+   "8.5.23"
+  ],
+  "modified": "2026-09-10",
+  "packages": [
+   "postcss@8.4.47"
+  ],
+  "published": "2026-08-03",
+  "severity": "MODERATE",
+  "summary": "PostCSS: incomplete fix of GHSA-6g55-p6wh-862q \u2014 attacker-controlled sourceMappingURL reads arbitrary .map files when `from` is unset",
+  "withdrawn": null
+ },
+ "GHSA-g3hv-75wg-m249": {
+  "cve": [
+   "CVE-2026-118764"
+  ],
+  "cvss": [
+   "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N"
+  ],
+  "fixed": [
+   "11.0.1"
+  ],
+  "modified": "2026-11-04",
+  "packages": [
+   "minimatch@9.0.5"
+  ],
+  "published": "2026-10-30",
+  "severity": "MODERATE",
+  "summary": "minimatch has potential denial of service via globparts amplification",
+  "withdrawn": null
+ },
+ "GHSA-g4jq-h2w9-997c": {
+  "cve": [
+   "CVE-2025-58751"
+  ],
+  "cvss": [
+   "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N"
+  ],
+  "fixed": [
+   "5.4.20",
+   "6.3.6",
+   "7.0.7",
+   "7.1.5"
+  ],
+  "modified": "2026-09-10",
+  "packages": [
+   "vite@5.4.14"
+  ],
+  "published": "2025-09-09",
+  "severity": "LOW",
+  "summary": "Vite middleware may serve files starting with the same name with the public directory",
+  "withdrawn": null
+ },
+ "GHSA-ghv9-86vm-4v8m": {
+  "cve": [
+   "CVE-2026-137199"
+  ],
+  "cvss": [
+   "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+  ],
+  "fixed": [
+   "6.0.7",
+   "7.1.0"
+  ],
+  "modified": "2026-12-01",
+  "packages": [
+   "cross-spawn@7.0.6"
+  ],
+  "published": "2026-12-01",
+  "severity": "CRITICAL",
+  "summary": "cross-spawn: Command injection on Windows when spawning batch files",
+  "withdrawn": null
+ },
+ "GHSA-gpj5-g38j-94v9": {
+  "cve": [
+   "CVE-2026-39356"
+  ],
+  "cvss": [
+   "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+  ],
+  "fixed": [
+   "0.45.2",
+   "1.0.0-beta.20"
+  ],
+  "modified": "2026-04-08",
+  "packages": [
+   "drizzle-orm@0.39.1"
+  ],
+  "published": "2026-04-08",
+  "severity": "HIGH",
+  "summary": "Drizzle ORM has SQL injection via improperly escaped SQL identifiers",
+  "withdrawn": null
+ },
+ "GHSA-j759-j44w-7fr8": {
+  "cve": [
+   "CVE-2026-41672"
+  ],
+  "cvss": [
+   "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N"
+  ],
+  "fixed": [
+   "0.8.13",
+   "0.9.10"
+  ],
+  "modified": "2026-09-10",
+  "packages": [
+   "@xmldom/xmldom@0.8.10"
+  ],
+  "published": "2026-04-22",
+  "severity": "HIGH",
+  "summary": "xmldom has XML node injection through unvalidated comment serialization",
+  "withdrawn": null
+ },
+ "GHSA-jqcg-44mw-7w3h": {
+  "cve": [
+   "CVE-2026-90711"
+  ],
+  "cvss": [
+   "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N"
+  ],
+  "fixed": [
+   "2.0.8"
+  ],
+  "modified": "2026-10-05",
+  "packages": [
+   "proxy-addr@2.0.7"
+  ],
+  "published": "2026-10-05",
+  "severity": "CRITICAL",
+  "summary": "proxy-addr vulnerable to IP spoofing via IPv4-mapped IPv6 trust subnet",
+  "withdrawn": null
+ },
+ "GHSA-jqfw-vq24-v9c3": {
+  "cve": [
+   "CVE-2025-58752"
+  ],
+  "cvss": [
+   "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N"
+  ],
+  "fixed": [
+   "5.4.20",
+   "6.3.6",
+   "7.0.7",
+   "7.1.5"
+  ],
+  "modified": "2026-09-10",
+  "packages": [
+   "vite@5.4.14"
+  ],
+  "published": "2025-09-09",
+  "severity": "LOW",
+  "summary": "Vite's `server.fs` settings were not applied to HTML files",
+  "withdrawn": null
+ },
+ "GHSA-m6qr-m48x-3xhh": {
+  "cve": [
+   "CVE-2026-137198"
+  ],
+  "cvss": [
+   "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:N/VI:H/VA:L/SC:N/SI:N/SA:N"
+  ],
+  "fixed": [
+   "6.0.7",
+   "7.1.0"
+  ],
+  "modified": "2026-12-04",
+  "packages": [
+   "cross-spawn@7.0.6"
+  ],
+  "published": "2026-12-04",
+  "severity": "HIGH",
+  "summary": "cross-spawn: Argument injection on Windows via backslashes before a double quote",
+  "withdrawn": null
+ },
+ "GHSA-mh99-v99m-4gvg": {
+  "cve": [
+   "CVE-2026-14257"
+  ],
+  "cvss": [
+   "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+  ],
+  "fixed": [
+   "1.1.17",
+   "2.1.3",
+   "3.0.3",
+   "5.0.8"
+  ],
+  "modified": "2026-09-10",
+  "packages": [
+   "brace-expansion@2.0.1"
+  ],
+  "published": "2026-07-24",
+  "severity": "HIGH",
+  "summary": "brace-expansion: DoS via unbounded expansion length causing an out-of-memory process crash",
+  "withdrawn": null
+ },
+ "GHSA-mrhx-c7xc-m3w5": {
+  "cve": [
+   "CVE-2023-54404"
+  ],
+  "cvss": [
+   "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+  ],
+  "fixed": [
+   "4.6.6"
+  ],
+  "modified": "2026-10-23",
+  "packages": [
+   "zod@3.23.8"
+  ],
+  "published": "2026-10-01",
+  "severity": "HIGH",
+  "summary": "Zod can exhaust memory while validating oversized constrained collections",
+  "withdrawn": null
+ },
+ "GHSA-mw96-cpmx-2vgc": {
+  "cve": [
+   "CVE-2026-27606"
+  ],
+  "cvss": [
+   "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:P"
+  ],
+  "fixed": [
+   "2.80.0",
+   "3.30.0",
+   "4.59.0"
+  ],
+  "modified": "2026-09-10",
+  "packages": [
+   "rollup@4.24.4"
+  ],
+  "published": "2026-02-25",
+  "severity": "HIGH",
+  "summary": "Rollup 4 has Arbitrary File Write via Path Traversal",
+  "withdrawn": null
+ },
+ "GHSA-px8p-9vwx-vf98": {
+  "cve": [
+   "CVE-2026-45820"
+  ],
+  "cvss": [
+   "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+  ],
+  "fixed": [
+   "0.4.9",
+   "0.5.4",
+   "0.6.11",
+   "0.7.5",
+   "0.8.3"
+  ],
+  "modified": "2026-09-10",
+  "packages": [
+   "fflate@0.6.10",
+   "fflate@0.8.2"
+  ],
+  "published": "2026-07-22",
+  "severity": "MODERATE",
+  "summary": "fflate unzipSync can enter an infinite loop when parsing malformed ZIP64 archives",
+  "withdrawn": null
+ },
+ "GHSA-q2hr-2g5m-vwhr": {
+  "cve": [
+   "CVE-2026-102277"
+  ],
+  "cvss": [
+   "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+  ],
+  "fixed": [
+   "1.1.21",
+   "2.1.7",
+   "3.0.9",
+   "5.0.12"
+  ],
+  "modified": "2026-09-30",
+  "packages": [
+   "brace-expansion@2.0.1"
+  ],
+  "published": "2026-09-29",
+  "severity": "MODERATE",
+  "summary": "brace-expansion: Quadratic-time expansion of the `{a},b}` rewrite causes CPU denial of service",
+  "withdrawn": null
+ },
+ "GHSA-q8mj-m7cp-5q26": {
+  "cve": [
+   "CVE-2026-8723"
+  ],
+  "cvss": [
+   "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+  ],
+  "fixed": [
+   "6.15.2"
+  ],
+  "modified": "2026-09-10",
+  "packages": [
+   "qs@6.13.0"
+  ],
+  "published": "2026-05-22",
+  "severity": "MODERATE",
+  "summary": "qs has a remotely triggerable DoS: qs.stringify crashes with TypeError on null/undefined entries in comma-format arrays when encodeValuesOnly is set",
+  "withdrawn": null
+ },
+ "GHSA-qhr7-859c-m2p7": {
+  "cve": [
+   "CVE-2026-102278"
+  ],
+  "cvss": [
+   "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+  ],
+  "fixed": [
+   "1.1.20",
+   "2.1.6",
+   "3.0.8",
+   "5.0.11"
+  ],
+  "modified": "2026-09-30",
+  "packages": [
+   "brace-expansion@2.0.1"
+  ],
+  "published": "2026-09-29",
+  "severity": "HIGH",
+  "summary": "brace-expansion: DoS via uncontrolled recursion on nested brace groups causing stack exhaustion",
+  "withdrawn": null
+ },
+ "GHSA-qx2v-qp2m-jg93": {
+  "cve": [
+   "CVE-2026-41305"
+  ],
+  "cvss": [
+   "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+  ],
+  "fixed": [
+   "8.5.10"
+  ],
+  "modified": "2026-09-10",
+  "packages": [
+   "postcss@8.4.47"
+  ],
+  "published": "2026-04-24",
+  "severity": "MODERATE",
+  "summary": "PostCSS has XSS via Unescaped </style> in its CSS Stringify Output",
+  "withdrawn": null
+ },
+ "GHSA-r28c-9q8g-f849": {
+  "cve": [
+   "CVE-2026-73646"
+  ],
+  "cvss": [
+   "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+  ],
+  "fixed": [
+   "8.5.18"
+  ],
+  "modified": "2026-09-10",
+  "packages": [
+   "postcss@8.4.47"
+  ],
+  "published": "2026-07-24",
+  "severity": "HIGH",
+  "summary": "PostCSS: Path Traversal in Previous Source Map Auto-Loading (sourceMappingURL) leads to Arbitrary .map File Disclosure",
+  "withdrawn": null
+ },
+ "GHSA-r5fr-rjxr-66jc": {
+  "cve": [
+   "CVE-2026-4800"
+  ],
+  "cvss": [
+   "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+  ],
+  "fixed": [
+   "4.18.0"
+  ],
+  "modified": "2026-10-17",
+  "packages": [
+   "lodash@4.17.21"
+  ],
+  "published": "2026-04-01",
+  "severity": "HIGH",
+  "summary": "lodash vulnerable to Code Injection via `_.template` imports key names",
+  "withdrawn": null
+ },
+ "GHSA-r825-w8mm-5pxw": {
+  "cve": [
+   "CVE-2026-112944"
+  ],
+  "cvss": [
+   "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N"
+  ],
+  "fixed": [
+   "1.1.0",
+   "2.14.2",
+   "6.4.4",
+   "7.3.7",
+   "8.1.6",
+   "8.2.4",
+   "8.3.3"
+  ],
+  "modified": "2026-10-20",
+  "packages": [
+   "vite@5.4.14"
+  ],
+  "published": "2026-10-20",
+  "severity": "MODERATE",
+  "summary": "launch-editor: Editor CLI flag misinterpretation causing arbitrary command execution for some editors",
+  "withdrawn": null
+ },
+ "GHSA-rgw5-rvv9-x895": {
+  "cve": [
+   "CVE-2026-69152"
+  ],
+  "cvss": [
+   "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+  ],
+  "fixed": [
+   "1.1.18",
+   "2.1.4",
+   "3.0.6",
+   "5.0.9"
+  ],
+  "modified": "2026-09-10",
+  "packages": [
+   "brace-expansion@2.0.1"
+  ],
+  "published": "2026-08-03",
+  "severity": "HIGH",
+  "summary": "brace-expansion: DoS via unbounded intermediate arrays, bypassing the CVE-2026-14257 mitigation",
+  "withdrawn": null
+ },
+ "GHSA-rj75-hqrm-r3gf": {
+  "cve": [
+   "CVE-2026-104844"
+  ],
+  "cvss": [
+   "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H"
+  ],
+  "fixed": [
+   "6.1.5",
+   "7.1.6"
+  ],
+  "modified": "2026-10-26",
+  "packages": [
+   "postcss-selector-parser@6.0.10",
+   "postcss-selector-parser@6.1.2"
+  ],
+  "published": "2026-10-05",
+  "severity": "MODERATE",
+  "summary": "PostCSS: Quadratic complexity in flat selector parsing allows CPU exhaustion",
+  "withdrawn": null
+ },
+ "GHSA-rq7h-c2jc-7f22": {
+  "cve": [
+   "CVE-2026-112946"
+  ],
+  "cvss": [
+   "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N"
+  ],
+  "fixed": [
+   "1.1.0",
+   "6.4.4",
+   "7.3.7",
+   "8.1.6",
+   "8.2.4",
+   "8.3.3"
+  ],
+  "modified": "2026-10-21",
+  "packages": [
+   "vite@5.4.14"
+  ],
+  "published": "2026-10-21",
+  "severity": "MODERATE",
+  "summary": "Vite: Files outside `server.fs.allow` could be served when project paths match system paths on non-Windows machine",
+  "withdrawn": null
+ },
+ "GHSA-v422-hmwv-36x6": {
+  "cve": [
+   "CVE-2026-12590"
+  ],
+  "cvss": [
+   "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L"
+  ],
+  "fixed": [
+   "1.20.6",
+   "2.3.0"
+  ],
+  "modified": "2026-09-10",
+  "packages": [
+   "body-parser@1.20.3"
+  ],
+  "published": "2026-07-20",
+  "severity": "LOW",
+  "summary": "body-parser vulnerable to denial of service when invalid limit value silently disables size enforcement",
+  "withdrawn": null
+ },
+ "GHSA-v6h2-p8h4-qcjw": {
+  "cve": [
+   "CVE-2025-5889"
+  ],
+  "cvss": [
+   "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L"
+  ],
+  "fixed": [
+   "1.1.12",
+   "2.0.2",
+   "3.0.1",
+   "4.0.1"
+  ],
+  "modified": "2026-09-10",
+  "packages": [
+   "brace-expansion@2.0.1"
+  ],
+  "published": "2025-06-09",
+  "severity": "LOW",
+  "summary": "brace-expansion Regular Expression Denial of Service vulnerability",
+  "withdrawn": null
+ },
+ "GHSA-v6wh-96g9-6wx3": {
+  "cve": [
+   "CVE-2026-53632"
+  ],
+  "cvss": [
+   "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:A/VC:N/VI:N/VA:N/SC:H/SI:H/SA:H"
+  ],
+  "fixed": [
+   "0.1.24",
+   "2.14.1",
+   "6.4.3",
+   "7.3.5",
+   "8.0.16"
+  ],
+  "modified": "2026-09-10",
+  "packages": [
+   "vite@5.4.14"
+  ],
+  "published": "2026-06-15",
+  "severity": "MODERATE",
+  "summary": "launch-editor: NTLMv2 hash disclosure via UNC path handling on Windows",
+  "withdrawn": null
+ },
+ "GHSA-w2rr-34g9-rvrj": {
+  "cve": [
+   "CVE-2026-83607"
+  ],
+  "cvss": [
+   "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N"
+  ],
+  "fixed": [
+   "0.8.14",
+   "0.9.11"
+  ],
+  "modified": "2026-09-08",
+  "packages": [
+   "@xmldom/xmldom@0.8.10"
+  ],
+  "published": "2026-09-08",
+  "severity": "HIGH",
+  "summary": "xmldom: Element name injection via createElement() bypasses requireWellFormed",
+  "withdrawn": null
+ },
+ "GHSA-w3gc-668g-rf8f": {
+  "cve": [
+   "CVE-2026-137197"
+  ],
+  "cvss": [
+   "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+  ],
+  "fixed": [
+   "6.0.8",
+   "7.1.1"
+  ],
+  "modified": "2026-12-05",
+  "packages": [
+   "cross-spawn@7.0.6"
+  ],
+  "published": "2026-12-04",
+  "severity": "HIGH",
+  "summary": "cross-spawn: Command injection on Windows when the command is not a plain program name or path",
+  "withdrawn": null
+ },
+ "GHSA-w7fw-mjwx-w883": {
+  "cve": [
+   "CVE-2026-2391"
+  ],
+  "cvss": [
+   "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L"
+  ],
+  "fixed": [
+   "6.14.2"
+  ],
+  "modified": "2026-09-10",
+  "packages": [
+   "qs@6.13.0"
+  ],
+  "published": "2026-02-12",
+  "severity": "LOW",
+  "summary": "qs's arrayLimit bypass in comma parsing allows denial of service",
+  "withdrawn": null
+ },
+ "GHSA-w9m9-85wc-3x92": {
+  "cve": [
+   "CVE-2026-9358"
+  ],
+  "cvss": [
+   "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L"
+  ],
+  "fixed": [
+   "6.1.3",
+   "7.1.3"
+  ],
+  "modified": "2026-09-10",
+  "packages": [
+   "postcss-selector-parser@6.1.2"
+  ],
+  "published": "2026-05-26",
+  "severity": "LOW",
+  "summary": "postcss-selector-parser allows denial of service through uncontrolled AST recursion",
+  "withdrawn": null
+ },
+ "GHSA-wh4c-j3r5-mjhp": {
+  "cve": [
+   "CVE-2026-34601"
+  ],
+  "cvss": [
+   "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N"
+  ],
+  "fixed": [
+   "0.8.12",
+   "0.9.9"
+  ],
+  "modified": "2026-09-10",
+  "packages": [
+   "@xmldom/xmldom@0.8.10"
+  ],
+  "published": "2026-04-01",
+  "severity": "HIGH",
+  "summary": "xmldom: XML injection via unsafe CDATA serialization allows attacker-controlled markup insertion",
+  "withdrawn": null
+ },
+ "GHSA-wrjc-x8rr-h8h6": {
+  "cve": [
+   "CVE-2026-53669"
+  ],
+  "cvss": [
+   "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:N/VI:L/VA:N/SC:L/SI:L/SA:N"
+  ],
+  "fixed": [
+   "7.18.0"
+  ],
+  "modified": "2026-09-10",
+  "packages": [
+   "react-router@6.30.0"
+  ],
+  "published": "2026-07-23",
+  "severity": "MODERATE",
+  "summary": "React Router: Open redirect via backslash in <Link> and useNavigate (CVE-2025-68470 bypass)",
+  "withdrawn": null
+ },
+ "GHSA-x4fp-j954-r2f4": {
+  "cve": [
+   "CVE-2026-83619"
+  ],
+  "cvss": [
+   "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N"
+  ],
+  "fixed": [
+   "0.8.15"
+  ],
+  "modified": "2026-09-08",
+  "packages": [
+   "@xmldom/xmldom@0.8.10"
+  ],
+  "published": "2026-09-08",
+  "severity": "HIGH",
+  "summary": "xmldom: End-tag Whitespace-Trim Regex ReDoS \u2014 quadratic backtracking in the 0.8.x end-tag parser",
+  "withdrawn": null
+ },
+ "GHSA-x574-m823-4x7w": {
+  "cve": [
+   "CVE-2025-30208"
+  ],
+  "cvss": [
+   "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:N/A:N"
+  ],
+  "fixed": [
+   "4.5.10",
+   "5.4.15",
+   "6.0.12",
+   "6.1.2",
+   "6.2.3"
+  ],
+  "modified": "2026-09-10",
+  "packages": [
+   "vite@5.4.14"
+  ],
+  "published": "2025-03-25",
+  "severity": "MODERATE",
+  "summary": "Vite bypasses server.fs.deny when using ?raw??",
+  "withdrawn": null
+ },
+ "GHSA-x6wf-f3px-wcqx": {
+  "cve": [
+   "CVE-2026-41675"
+  ],
+  "cvss": [
+   "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N"
+  ],
+  "fixed": [
+   "0.8.13",
+   "0.9.10"
+  ],
+  "modified": "2026-09-10",
+  "packages": [
+   "@xmldom/xmldom@0.8.10"
+  ],
+  "published": "2026-04-22",
+  "severity": "HIGH",
+  "summary": "xmldom has XML node injection through unvalidated processing instruction serialization",
+  "withdrawn": null
+ },
+ "GHSA-x7hr-w5r2-h6wg": {
+  "cve": [
+   "CVE-2024-53382"
+  ],
+  "cvss": [
+   "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:L/I:L/A:N"
+  ],
+  "fixed": [
+   "1.30.0"
+  ],
+  "modified": "2026-09-10",
+  "packages": [
+   "prismjs@1.27.0"
+  ],
+  "published": "2025-03-03",
+  "severity": "MODERATE",
+  "summary": "PrismJS DOM Clobbering vulnerability",
+  "withdrawn": null
+ },
+ "GHSA-x8j4-g9rr-8j87": {
+  "cve": [
+   "CVE-2026-139998"
+  ],
+  "cvss": [
+   "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N"
+  ],
+  "fixed": [
+   "7.18.3",
+   "8.3.1"
+  ],
+  "modified": "2026-12-01",
+  "packages": [
+   "react-router@6.30.0"
+  ],
+  "published": "2026-12-01",
+  "severity": "HIGH",
+  "summary": "React Router: Polynomial-time ReDoS in matchPath and matchRoutes trailing-slash handling",
+  "withdrawn": null
+ },
+ "GHSA-xcj6-pq6g-qj4x": {
+  "cve": [
+   "CVE-2025-31486"
+  ],
+  "cvss": [
+   "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:N/A:N"
+  ],
+  "fixed": [
+   "4.5.12",
+   "5.4.17",
+   "6.0.14",
+   "6.1.4",
+   "6.2.5"
+  ],
+  "modified": "2026-09-10",
+  "packages": [
+   "vite@5.4.14"
+  ],
+  "published": "2025-04-04",
+  "severity": "MODERATE",
+  "summary": "Vite allows server.fs.deny to be bypassed with .svg or relative paths",
+  "withdrawn": null
+ },
+ "GHSA-xwg4-73v4-xw9w": {
+  "cve": [
+   "CVE-2026-73086"
+  ],
+  "cvss": [
+   "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N"
+  ],
+  "fixed": [
+   "3.3.12",
+   "5.1.11"
+  ],
+  "modified": "2026-09-01",
+  "packages": [
+   "nanoid@3.3.8"
+  ],
+  "published": "2026-09-01",
+  "severity": "HIGH",
+  "summary": "nanoid: Integer Overflow or Wraparound",
+  "withdrawn": null
+ },
+ "GHSA-xxjr-mmjv-4gpg": {
+  "cve": [
+   "CVE-2025-13465"
+  ],
+  "cvss": [
+   "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:L"
+  ],
+  "fixed": [
+   "4.17.23",
+   "4.18.0"
+  ],
+  "modified": "2026-11-04",
+  "packages": [
+   "lodash@4.17.21"
+  ],
+  "published": "2026-01-21",
+  "severity": "MODERATE",
+  "summary": "Lodash has Prototype Pollution Vulnerability in `_.unset`, `_.omit`, and `_.pullAt` functions",
+  "withdrawn": null
+ }
+}

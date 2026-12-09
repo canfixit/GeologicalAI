@@ -1,0 +1,48 @@
+== npm ci
+npm notice
+npm notice New major version of npm available! 10.9.9 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice
+ci exit 0
+== check (tsc)
+
+> rest-express@1.0.0 check
+> tsc
+
+client/src/components/InteractiveControls.tsx(248,28): error TS2304: Cannot find name 'colorByProperty'.
+client/src/components/InteractiveControls.tsx(249,47): error TS2304: Cannot find name 'setColorByProperty'.
+client/src/components/ui/interface.tsx(6,26): error TS2307: Cannot find module '../game/Confetti' or its corresponding type declarations.
+client/src/components/ui/interface.tsx(18,33): error TS2339: Property 'blur' does not exist on type 'Element'.
+server/vite.ts(42,5): error TS2322: Type '{ middlewareMode: boolean; hmr: { server: Server<typeof IncomingMessage, typeof ServerResponse>; }; allowedHosts: boolean; }' is not assignable to type 'ServerOptions'.
+  Types of property 'allowedHosts' are incompatible.
+    Type 'boolean' is not assignable to type 'true | string[] | undefined'.
+tsc exit 2
+== build
+rendering chunks...
+computing gzip size...
+../dist/public/index.html                     0.90 kB │ gzip:   0.50 kB
+../dist/public/assets/index-mzfzBZhD.css     63.93 kB │ gzip:  11.28 kB
+../dist/public/assets/index-BH_sz7rw.js   1,306.99 kB │ gzip: 373.95 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 18.57s
+
+  dist/index.js  16.2kb
+
+⚡ Done in 7ms
+build exit 0
+dist:
+total 32
+drwxr-xr-x  3 root root  4096 Dec  8 22:30 .
+drwxr-xr-x 10 root root  4096 Dec  8 22:30 ..
+-rw-r--r--  1 root root 16621 Dec  8 22:30 index.js
+drwxr-xr-x  7 root root  4096 Dec  8 22:30 public
+
+dist/public:
+total 32
+drwxr-xr-x 7 root root 4096 Dec  8 22:30 .
+2.8M	dist/public

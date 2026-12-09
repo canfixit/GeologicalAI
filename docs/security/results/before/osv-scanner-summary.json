@@ -1,0 +1,1356 @@
+{
+ "tool": "osv-scanner 2.7.1",
+ "note": "Compact summary of the baseline scan of main@29ff368; full advisory data in docs/security/evidence/osv-advisories-verified.json",
+ "findings": [
+  {
+   "source": "package-lock.json",
+   "package": "@babel/core",
+   "version": "7.26.0",
+   "ids": [
+    "GHSA-4x5r-pxfx-6jf8"
+   ],
+   "aliases": [
+    "CVE-2026-49356",
+    "GHSA-4x5r-pxfx-6jf8"
+   ],
+   "max_severity": "3.2"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "@babel/helpers",
+   "version": "7.26.0",
+   "ids": [
+    "GHSA-968p-4wvh-cqc8"
+   ],
+   "aliases": [
+    "CVE-2025-27789",
+    "GHSA-968p-4wvh-cqc8"
+   ],
+   "max_severity": "6.2"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "@babel/runtime",
+   "version": "7.26.0",
+   "ids": [
+    "GHSA-968p-4wvh-cqc8"
+   ],
+   "aliases": [
+    "CVE-2025-27789",
+    "GHSA-968p-4wvh-cqc8"
+   ],
+   "max_severity": "6.2"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "@remix-run/router",
+   "version": "1.23.0",
+   "ids": [
+    "GHSA-2j2x-hqr9-3h42"
+   ],
+   "aliases": [
+    "CVE-2026-40181",
+    "GHSA-2j2x-hqr9-3h42"
+   ],
+   "max_severity": "6.6"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "@remix-run/router",
+   "version": "1.23.0",
+   "ids": [
+    "GHSA-2w69-qvjg-hvjx"
+   ],
+   "aliases": [
+    "CVE-2026-22029",
+    "GHSA-2w69-qvjg-hvjx"
+   ],
+   "max_severity": "8.0"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "@xmldom/xmldom",
+   "version": "0.8.10",
+   "ids": [
+    "GHSA-27p8-2357-5qqv"
+   ],
+   "aliases": [
+    "CVE-2026-83608",
+    "GHSA-27p8-2357-5qqv"
+   ],
+   "max_severity": "8.7"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "@xmldom/xmldom",
+   "version": "0.8.10",
+   "ids": [
+    "GHSA-2v35-w6hq-6mfw"
+   ],
+   "aliases": [
+    "CVE-2026-41673",
+    "GHSA-2v35-w6hq-6mfw"
+   ],
+   "max_severity": "8.7"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "@xmldom/xmldom",
+   "version": "0.8.10",
+   "ids": [
+    "GHSA-4w3w-2rp5-g8jm"
+   ],
+   "aliases": [
+    "CVE-2026-83605",
+    "GHSA-4w3w-2rp5-g8jm"
+   ],
+   "max_severity": "8.7"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "@xmldom/xmldom",
+   "version": "0.8.10",
+   "ids": [
+    "GHSA-6gmq-8vp8-gcm6"
+   ],
+   "aliases": [
+    "CVE-2026-83610",
+    "GHSA-6gmq-8vp8-gcm6"
+   ],
+   "max_severity": "6.3"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "@xmldom/xmldom",
+   "version": "0.8.10",
+   "ids": [
+    "GHSA-6h8r-xr42-gp59"
+   ],
+   "aliases": [
+    "CVE-2026-83611",
+    "GHSA-6h8r-xr42-gp59"
+   ],
+   "max_severity": "6.9"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "@xmldom/xmldom",
+   "version": "0.8.10",
+   "ids": [
+    "GHSA-8344-3jmq-59r6"
+   ],
+   "aliases": [
+    "CVE-2026-83613",
+    "GHSA-8344-3jmq-59r6"
+   ],
+   "max_severity": "8.7"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "@xmldom/xmldom",
+   "version": "0.8.10",
+   "ids": [
+    "GHSA-93r5-fhx6-vmg9"
+   ],
+   "aliases": [
+    "CVE-2026-83614",
+    "GHSA-93r5-fhx6-vmg9"
+   ],
+   "max_severity": "8.7"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "@xmldom/xmldom",
+   "version": "0.8.10",
+   "ids": [
+    "GHSA-965w-775f-mr7g"
+   ],
+   "aliases": [
+    "CVE-2026-83615",
+    "GHSA-965w-775f-mr7g"
+   ],
+   "max_severity": "8.7"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "@xmldom/xmldom",
+   "version": "0.8.10",
+   "ids": [
+    "GHSA-c7q8-3ch8-vqpv"
+   ],
+   "aliases": [
+    "CVE-2026-83616",
+    "GHSA-c7q8-3ch8-vqpv"
+   ],
+   "max_severity": "8.7"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "@xmldom/xmldom",
+   "version": "0.8.10",
+   "ids": [
+    "GHSA-f6ww-3ggp-fr8h"
+   ],
+   "aliases": [
+    "CVE-2026-41674",
+    "GHSA-f6ww-3ggp-fr8h"
+   ],
+   "max_severity": "8.7"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "@xmldom/xmldom",
+   "version": "0.8.10",
+   "ids": [
+    "GHSA-j759-j44w-7fr8"
+   ],
+   "aliases": [
+    "CVE-2026-41672",
+    "GHSA-j759-j44w-7fr8"
+   ],
+   "max_severity": "8.7"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "@xmldom/xmldom",
+   "version": "0.8.10",
+   "ids": [
+    "GHSA-w2rr-34g9-rvrj"
+   ],
+   "aliases": [
+    "CVE-2026-83607",
+    "GHSA-w2rr-34g9-rvrj"
+   ],
+   "max_severity": "8.7"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "@xmldom/xmldom",
+   "version": "0.8.10",
+   "ids": [
+    "GHSA-wh4c-j3r5-mjhp"
+   ],
+   "aliases": [
+    "CVE-2026-34601",
+    "GHSA-wh4c-j3r5-mjhp"
+   ],
+   "max_severity": "7.5"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "@xmldom/xmldom",
+   "version": "0.8.10",
+   "ids": [
+    "GHSA-x4fp-j954-r2f4"
+   ],
+   "aliases": [
+    "CVE-2026-83619",
+    "GHSA-x4fp-j954-r2f4"
+   ],
+   "max_severity": "8.7"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "@xmldom/xmldom",
+   "version": "0.8.10",
+   "ids": [
+    "GHSA-x6wf-f3px-wcqx"
+   ],
+   "aliases": [
+    "CVE-2026-41675",
+    "GHSA-x6wf-f3px-wcqx"
+   ],
+   "max_severity": "8.7"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "body-parser",
+   "version": "1.20.3",
+   "ids": [
+    "GHSA-27r3-jxmh-p828"
+   ],
+   "aliases": [
+    "CVE-2026-111181",
+    "GHSA-27r3-jxmh-p828"
+   ],
+   "max_severity": "7.5"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "body-parser",
+   "version": "1.20.3",
+   "ids": [
+    "GHSA-v422-hmwv-36x6"
+   ],
+   "aliases": [
+    "CVE-2026-12590",
+    "GHSA-v422-hmwv-36x6"
+   ],
+   "max_severity": "3.7"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "brace-expansion",
+   "version": "2.0.1",
+   "ids": [
+    "GHSA-3jxr-9vmj-r5cp"
+   ],
+   "aliases": [
+    "CVE-2026-13149",
+    "GHSA-3jxr-9vmj-r5cp"
+   ],
+   "max_severity": "7.7"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "brace-expansion",
+   "version": "2.0.1",
+   "ids": [
+    "GHSA-6j4f-fj2g-mc7p"
+   ],
+   "aliases": [
+    "CVE-2026-102276",
+    "GHSA-6j4f-fj2g-mc7p"
+   ],
+   "max_severity": "7.5"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "brace-expansion",
+   "version": "2.0.1",
+   "ids": [
+    "GHSA-f886-m6hf-6m8v"
+   ],
+   "aliases": [
+    "CVE-2026-33750",
+    "GHSA-f886-m6hf-6m8v"
+   ],
+   "max_severity": "6.5"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "brace-expansion",
+   "version": "2.0.1",
+   "ids": [
+    "GHSA-mh99-v99m-4gvg"
+   ],
+   "aliases": [
+    "CVE-2026-14257",
+    "GHSA-mh99-v99m-4gvg"
+   ],
+   "max_severity": "7.5"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "brace-expansion",
+   "version": "2.0.1",
+   "ids": [
+    "GHSA-q2hr-2g5m-vwhr"
+   ],
+   "aliases": [
+    "CVE-2026-102277",
+    "GHSA-q2hr-2g5m-vwhr"
+   ],
+   "max_severity": "5.3"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "brace-expansion",
+   "version": "2.0.1",
+   "ids": [
+    "GHSA-qhr7-859c-m2p7"
+   ],
+   "aliases": [
+    "CVE-2026-102278",
+    "GHSA-qhr7-859c-m2p7"
+   ],
+   "max_severity": "7.5"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "brace-expansion",
+   "version": "2.0.1",
+   "ids": [
+    "GHSA-rgw5-rvv9-x895"
+   ],
+   "aliases": [
+    "CVE-2026-69152",
+    "GHSA-rgw5-rvv9-x895"
+   ],
+   "max_severity": "7.5"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "brace-expansion",
+   "version": "2.0.1",
+   "ids": [
+    "GHSA-v6h2-p8h4-qcjw"
+   ],
+   "aliases": [
+    "CVE-2025-5889",
+    "GHSA-v6h2-p8h4-qcjw"
+   ],
+   "max_severity": "3.1"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "browserslist",
+   "version": "4.24.2",
+   "ids": [
+    "GHSA-73wf-gq98-2v4g"
+   ],
+   "aliases": [
+    "CVE-2026-73088",
+    "GHSA-73wf-gq98-2v4g"
+   ],
+   "max_severity": "7.5"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "browserslist",
+   "version": "4.24.2",
+   "ids": [
+    "GHSA-c83g-rgw3-j3cx"
+   ],
+   "aliases": [
+    "CVE-2026-73089",
+    "GHSA-c83g-rgw3-j3cx"
+   ],
+   "max_severity": "7.5"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "cross-spawn",
+   "version": "7.0.6",
+   "ids": [
+    "GHSA-ghv9-86vm-4v8m"
+   ],
+   "aliases": [
+    "CVE-2026-137199",
+    "GHSA-ghv9-86vm-4v8m"
+   ],
+   "max_severity": "9.2"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "cross-spawn",
+   "version": "7.0.6",
+   "ids": [
+    "GHSA-m6qr-m48x-3xhh"
+   ],
+   "aliases": [
+    "CVE-2026-137198",
+    "GHSA-m6qr-m48x-3xhh"
+   ],
+   "max_severity": "8.3"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "cross-spawn",
+   "version": "7.0.6",
+   "ids": [
+    "GHSA-w3gc-668g-rf8f"
+   ],
+   "aliases": [
+    "CVE-2026-137197",
+    "GHSA-w3gc-668g-rf8f"
+   ],
+   "max_severity": "8.1"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "drizzle-orm",
+   "version": "0.39.1",
+   "ids": [
+    "GHSA-gpj5-g38j-94v9"
+   ],
+   "aliases": [
+    "CVE-2026-39356",
+    "GHSA-gpj5-g38j-94v9"
+   ],
+   "max_severity": "7.5"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "esbuild",
+   "version": "0.18.20",
+   "ids": [
+    "GHSA-67mh-4wv8-2f99"
+   ],
+   "aliases": [
+    "GHSA-67mh-4wv8-2f99"
+   ],
+   "max_severity": "5.3"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "esbuild",
+   "version": "0.19.12",
+   "ids": [
+    "GHSA-67mh-4wv8-2f99"
+   ],
+   "aliases": [
+    "GHSA-67mh-4wv8-2f99"
+   ],
+   "max_severity": "5.3"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "esbuild",
+   "version": "0.21.5",
+   "ids": [
+    "GHSA-67mh-4wv8-2f99"
+   ],
+   "aliases": [
+    "GHSA-67mh-4wv8-2f99"
+   ],
+   "max_severity": "5.3"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "esbuild",
+   "version": "0.23.1",
+   "ids": [
+    "GHSA-67mh-4wv8-2f99"
+   ],
+   "aliases": [
+    "GHSA-67mh-4wv8-2f99"
+   ],
+   "max_severity": "5.3"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "fflate",
+   "version": "0.6.10",
+   "ids": [
+    "GHSA-px8p-9vwx-vf98"
+   ],
+   "aliases": [
+    "CVE-2026-45820",
+    "GHSA-px8p-9vwx-vf98"
+   ],
+   "max_severity": "7.5"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "fflate",
+   "version": "0.8.2",
+   "ids": [
+    "GHSA-px8p-9vwx-vf98"
+   ],
+   "aliases": [
+    "CVE-2026-45820",
+    "GHSA-px8p-9vwx-vf98"
+   ],
+   "max_severity": "7.5"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "glob",
+   "version": "10.4.5",
+   "ids": [
+    "GHSA-3g3m-2fjr-6pw4"
+   ],
+   "aliases": [
+    "CVE-2026-118773",
+    "GHSA-3g3m-2fjr-6pw4"
+   ],
+   "max_severity": "6.3"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "glob",
+   "version": "10.4.5",
+   "ids": [
+    "GHSA-5j98-mcp5-4vw2"
+   ],
+   "aliases": [
+    "CVE-2025-64756",
+    "GHSA-5j98-mcp5-4vw2"
+   ],
+   "max_severity": "7.5"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "glob",
+   "version": "10.4.5",
+   "ids": [
+    "GHSA-c6wh-w8c3-cv3g"
+   ],
+   "aliases": [
+    "CVE-2026-144291",
+    "GHSA-c6wh-w8c3-cv3g"
+   ],
+   "max_severity": "6.3"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "lodash",
+   "version": "4.17.21",
+   "ids": [
+    "GHSA-r5fr-rjxr-66jc"
+   ],
+   "aliases": [
+    "CVE-2026-4800",
+    "GHSA-r5fr-rjxr-66jc"
+   ],
+   "max_severity": "8.1"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "lodash",
+   "version": "4.17.21",
+   "ids": [
+    "GHSA-xxjr-mmjv-4gpg"
+   ],
+   "aliases": [
+    "CVE-2025-13465",
+    "GHSA-xxjr-mmjv-4gpg"
+   ],
+   "max_severity": "6.9"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "minimatch",
+   "version": "9.0.5",
+   "ids": [
+    "GHSA-23c5-xmqv-rm74"
+   ],
+   "aliases": [
+    "CVE-2026-27904",
+    "GHSA-23c5-xmqv-rm74"
+   ],
+   "max_severity": "7.5"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "minimatch",
+   "version": "9.0.5",
+   "ids": [
+    "GHSA-3ppc-4f35-3m26"
+   ],
+   "aliases": [
+    "CVE-2026-26996",
+    "GHSA-3ppc-4f35-3m26"
+   ],
+   "max_severity": "8.7"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "minimatch",
+   "version": "9.0.5",
+   "ids": [
+    "GHSA-7r86-cg39-jmmj"
+   ],
+   "aliases": [
+    "CVE-2026-27903",
+    "GHSA-7r86-cg39-jmmj"
+   ],
+   "max_severity": "7.5"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "minimatch",
+   "version": "9.0.5",
+   "ids": [
+    "GHSA-c859-jr93-m5j4"
+   ],
+   "aliases": [
+    "CVE-2026-140006",
+    "GHSA-c859-jr93-m5j4"
+   ],
+   "max_severity": "5.4"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "minimatch",
+   "version": "9.0.5",
+   "ids": [
+    "GHSA-g3hv-75wg-m249"
+   ],
+   "aliases": [
+    "CVE-2026-118764",
+    "GHSA-g3hv-75wg-m249"
+   ],
+   "max_severity": "6.9"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "nanoid",
+   "version": "3.3.8",
+   "ids": [
+    "GHSA-28wg-ghj8-5hjv"
+   ],
+   "aliases": [
+    "CVE-2026-67214",
+    "GHSA-28wg-ghj8-5hjv"
+   ],
+   "max_severity": "8.2"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "nanoid",
+   "version": "3.3.8",
+   "ids": [
+    "GHSA-2v37-7h3g-55p8"
+   ],
+   "aliases": [
+    "CVE-2026-67213",
+    "GHSA-2v37-7h3g-55p8"
+   ],
+   "max_severity": "8.2"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "nanoid",
+   "version": "3.3.8",
+   "ids": [
+    "GHSA-xwg4-73v4-xw9w"
+   ],
+   "aliases": [
+    "CVE-2026-73086",
+    "GHSA-xwg4-73v4-xw9w"
+   ],
+   "max_severity": "7.4"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "on-headers",
+   "version": "1.0.2",
+   "ids": [
+    "GHSA-76c9-3jph-rj3q"
+   ],
+   "aliases": [
+    "CVE-2025-7339",
+    "GHSA-76c9-3jph-rj3q"
+   ],
+   "max_severity": "3.4"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "path-to-regexp",
+   "version": "0.1.12",
+   "ids": [
+    "GHSA-37ch-88jc-xwx2"
+   ],
+   "aliases": [
+    "CVE-2024-45296",
+    "CVE-2026-4867",
+    "GHSA-37ch-88jc-xwx2",
+    "GHSA-9wv6-86v2-598j"
+   ],
+   "max_severity": "7.5"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "picomatch",
+   "version": "2.3.1",
+   "ids": [
+    "GHSA-3v7f-55p6-f55p"
+   ],
+   "aliases": [
+    "CVE-2026-33672",
+    "GHSA-3v7f-55p6-f55p"
+   ],
+   "max_severity": "5.3"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "picomatch",
+   "version": "2.3.1",
+   "ids": [
+    "GHSA-c2c7-rcm5-vvqj"
+   ],
+   "aliases": [
+    "CVE-2026-33671",
+    "GHSA-c2c7-rcm5-vvqj"
+   ],
+   "max_severity": "7.5"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "picomatch",
+   "version": "4.0.2",
+   "ids": [
+    "GHSA-3v7f-55p6-f55p"
+   ],
+   "aliases": [
+    "CVE-2026-33672",
+    "GHSA-3v7f-55p6-f55p"
+   ],
+   "max_severity": "5.3"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "picomatch",
+   "version": "4.0.2",
+   "ids": [
+    "GHSA-c2c7-rcm5-vvqj"
+   ],
+   "aliases": [
+    "CVE-2026-33671",
+    "GHSA-c2c7-rcm5-vvqj"
+   ],
+   "max_severity": "7.5"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "postcss",
+   "version": "8.4.47",
+   "ids": [
+    "GHSA-6g55-p6wh-862q"
+   ],
+   "aliases": [
+    "CVE-2026-45623",
+    "GHSA-6g55-p6wh-862q"
+   ],
+   "max_severity": "7.5"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "postcss",
+   "version": "8.4.47",
+   "ids": [
+    "GHSA-fxqj-rqcc-2cmp"
+   ],
+   "aliases": [
+    "CVE-2026-69153",
+    "GHSA-fxqj-rqcc-2cmp"
+   ],
+   "max_severity": "6.3"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "postcss",
+   "version": "8.4.47",
+   "ids": [
+    "GHSA-qx2v-qp2m-jg93"
+   ],
+   "aliases": [
+    "CVE-2026-41305",
+    "GHSA-qx2v-qp2m-jg93"
+   ],
+   "max_severity": "6.1"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "postcss",
+   "version": "8.4.47",
+   "ids": [
+    "GHSA-r28c-9q8g-f849"
+   ],
+   "aliases": [
+    "CVE-2026-73646",
+    "GHSA-r28c-9q8g-f849"
+   ],
+   "max_severity": "7.5"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "postcss-selector-parser",
+   "version": "6.0.10",
+   "ids": [
+    "GHSA-rj75-hqrm-r3gf"
+   ],
+   "aliases": [
+    "CVE-2026-104844",
+    "GHSA-rj75-hqrm-r3gf"
+   ],
+   "max_severity": "5.9"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "postcss-selector-parser",
+   "version": "6.1.2",
+   "ids": [
+    "GHSA-rj75-hqrm-r3gf"
+   ],
+   "aliases": [
+    "CVE-2026-104844",
+    "GHSA-rj75-hqrm-r3gf"
+   ],
+   "max_severity": "5.9"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "postcss-selector-parser",
+   "version": "6.1.2",
+   "ids": [
+    "GHSA-w9m9-85wc-3x92"
+   ],
+   "aliases": [
+    "CVE-2026-9358",
+    "GHSA-w9m9-85wc-3x92"
+   ],
+   "max_severity": "4.3"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "prismjs",
+   "version": "1.27.0",
+   "ids": [
+    "GHSA-x7hr-w5r2-h6wg"
+   ],
+   "aliases": [
+    "CVE-2024-53382",
+    "GHSA-x7hr-w5r2-h6wg"
+   ],
+   "max_severity": "4.9"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "proxy-addr",
+   "version": "2.0.7",
+   "ids": [
+    "GHSA-jqcg-44mw-7w3h"
+   ],
+   "aliases": [
+    "CVE-2026-90711",
+    "GHSA-jqcg-44mw-7w3h"
+   ],
+   "max_severity": "9.1"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "qs",
+   "version": "6.13.0",
+   "ids": [
+    "GHSA-4mjr-xmp4-gh2g"
+   ],
+   "aliases": [
+    "CVE-2026-82417",
+    "GHSA-4mjr-xmp4-gh2g"
+   ],
+   "max_severity": "6.3"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "qs",
+   "version": "6.13.0",
+   "ids": [
+    "GHSA-6pq8-jhm2-2vcw"
+   ],
+   "aliases": [
+    "CVE-2026-110816",
+    "GHSA-6pq8-jhm2-2vcw"
+   ],
+   "max_severity": "6.3"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "qs",
+   "version": "6.13.0",
+   "ids": [
+    "GHSA-6rw7-vpxm-498p"
+   ],
+   "aliases": [
+    "CVE-2025-15284",
+    "GHSA-6rw7-vpxm-498p"
+   ],
+   "max_severity": "6.3"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "qs",
+   "version": "6.13.0",
+   "ids": [
+    "GHSA-q8mj-m7cp-5q26"
+   ],
+   "aliases": [
+    "CVE-2026-8723",
+    "GHSA-q8mj-m7cp-5q26"
+   ],
+   "max_severity": "6.3"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "qs",
+   "version": "6.13.0",
+   "ids": [
+    "GHSA-w7fw-mjwx-w883"
+   ],
+   "aliases": [
+    "CVE-2026-2391",
+    "GHSA-w7fw-mjwx-w883"
+   ],
+   "max_severity": "3.7"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "react-router",
+   "version": "6.30.0",
+   "ids": [
+    "GHSA-2j2x-hqr9-3h42"
+   ],
+   "aliases": [
+    "CVE-2026-40181",
+    "GHSA-2j2x-hqr9-3h42"
+   ],
+   "max_severity": "6.6"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "react-router",
+   "version": "6.30.0",
+   "ids": [
+    "GHSA-337j-9hxr-rhxg"
+   ],
+   "aliases": [
+    "CVE-2026-53666",
+    "GHSA-337j-9hxr-rhxg"
+   ],
+   "max_severity": "6.1"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "react-router",
+   "version": "6.30.0",
+   "ids": [
+    "GHSA-7m2v-44vx-v55w"
+   ],
+   "aliases": [
+    "CVE-2026-139997",
+    "GHSA-7m2v-44vx-v55w"
+   ],
+   "max_severity": "5.3"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "react-router",
+   "version": "6.30.0",
+   "ids": [
+    "GHSA-9jcx-v3wj-wh4m"
+   ],
+   "aliases": [
+    "CVE-2025-68470",
+    "GHSA-9jcx-v3wj-wh4m"
+   ],
+   "max_severity": "6.5"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "react-router",
+   "version": "6.30.0",
+   "ids": [
+    "GHSA-wrjc-x8rr-h8h6"
+   ],
+   "aliases": [
+    "CVE-2026-53669",
+    "GHSA-wrjc-x8rr-h8h6"
+   ],
+   "max_severity": "5.1"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "react-router",
+   "version": "6.30.0",
+   "ids": [
+    "GHSA-x8j4-g9rr-8j87"
+   ],
+   "aliases": [
+    "CVE-2026-139998",
+    "GHSA-x8j4-g9rr-8j87"
+   ],
+   "max_severity": "8.7"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "rollup",
+   "version": "4.24.4",
+   "ids": [
+    "GHSA-mw96-cpmx-2vgc"
+   ],
+   "aliases": [
+    "CVE-2026-27606",
+    "GHSA-mw96-cpmx-2vgc"
+   ],
+   "max_severity": "8.8"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "source-map-js",
+   "version": "1.2.1",
+   "ids": [
+    "GHSA-68fv-2mgg-jv7q"
+   ],
+   "aliases": [
+    "CVE-2026-93749",
+    "GHSA-68fv-2mgg-jv7q"
+   ],
+   "max_severity": "8.7"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "vite",
+   "version": "5.4.14",
+   "ids": [
+    "GHSA-356w-63v5-8wf4"
+   ],
+   "aliases": [
+    "CVE-2025-32395",
+    "GHSA-356w-63v5-8wf4"
+   ],
+   "max_severity": "6.0"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "vite",
+   "version": "5.4.14",
+   "ids": [
+    "GHSA-4r4m-qw57-chr8"
+   ],
+   "aliases": [
+    "CVE-2025-31125",
+    "GHSA-4r4m-qw57-chr8"
+   ],
+   "max_severity": "5.3"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "vite",
+   "version": "5.4.14",
+   "ids": [
+    "GHSA-4w7w-66w2-5vf9"
+   ],
+   "aliases": [
+    "CVE-2026-39365",
+    "GHSA-4w7w-66w2-5vf9"
+   ],
+   "max_severity": "6.3"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "vite",
+   "version": "5.4.14",
+   "ids": [
+    "GHSA-587h-7wmj-h5pm"
+   ],
+   "aliases": [
+    "CVE-2026-112942",
+    "GHSA-587h-7wmj-h5pm"
+   ],
+   "max_severity": "7.5"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "vite",
+   "version": "5.4.14",
+   "ids": [
+    "GHSA-698v-4r3x-3vcv"
+   ],
+   "aliases": [
+    "CVE-2026-112943",
+    "GHSA-698v-4r3x-3vcv"
+   ],
+   "max_severity": "6.3"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "vite",
+   "version": "5.4.14",
+   "ids": [
+    "GHSA-859w-5945-r5v3"
+   ],
+   "aliases": [
+    "CVE-2025-46565",
+    "GHSA-859w-5945-r5v3"
+   ],
+   "max_severity": "6.0"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "vite",
+   "version": "5.4.14",
+   "ids": [
+    "GHSA-93m4-6634-74q7"
+   ],
+   "aliases": [
+    "CVE-2025-62522",
+    "GHSA-93m4-6634-74q7"
+   ],
+   "max_severity": "6.0"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "vite",
+   "version": "5.4.14",
+   "ids": [
+    "GHSA-9jrq-w75r-8gcw"
+   ],
+   "aliases": [
+    "CVE-2026-112945",
+    "GHSA-9jrq-w75r-8gcw"
+   ],
+   "max_severity": "2.1"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "vite",
+   "version": "5.4.14",
+   "ids": [
+    "GHSA-fx2h-pf6j-xcff"
+   ],
+   "aliases": [
+    "CVE-2026-53571",
+    "GHSA-fx2h-pf6j-xcff"
+   ],
+   "max_severity": "6.9"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "vite",
+   "version": "5.4.14",
+   "ids": [
+    "GHSA-g4jq-h2w9-997c"
+   ],
+   "aliases": [
+    "CVE-2025-58751",
+    "GHSA-g4jq-h2w9-997c"
+   ],
+   "max_severity": "2.3"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "vite",
+   "version": "5.4.14",
+   "ids": [
+    "GHSA-jqfw-vq24-v9c3"
+   ],
+   "aliases": [
+    "CVE-2025-58752",
+    "GHSA-jqfw-vq24-v9c3"
+   ],
+   "max_severity": "2.3"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "vite",
+   "version": "5.4.14",
+   "ids": [
+    "GHSA-r825-w8mm-5pxw"
+   ],
+   "aliases": [
+    "CVE-2026-112944",
+    "GHSA-r825-w8mm-5pxw"
+   ],
+   "max_severity": "6.3"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "vite",
+   "version": "5.4.14",
+   "ids": [
+    "GHSA-rq7h-c2jc-7f22"
+   ],
+   "aliases": [
+    "CVE-2026-112946",
+    "GHSA-rq7h-c2jc-7f22"
+   ],
+   "max_severity": "6.3"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "vite",
+   "version": "5.4.14",
+   "ids": [
+    "GHSA-v6wh-96g9-6wx3"
+   ],
+   "aliases": [
+    "CVE-2026-53632",
+    "GHSA-v6wh-96g9-6wx3"
+   ],
+   "max_severity": "5.5"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "vite",
+   "version": "5.4.14",
+   "ids": [
+    "GHSA-x574-m823-4x7w"
+   ],
+   "aliases": [
+    "CVE-2025-30208",
+    "GHSA-x574-m823-4x7w"
+   ],
+   "max_severity": "5.3"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "vite",
+   "version": "5.4.14",
+   "ids": [
+    "GHSA-xcj6-pq6g-qj4x"
+   ],
+   "aliases": [
+    "CVE-2025-31486",
+    "GHSA-xcj6-pq6g-qj4x"
+   ],
+   "max_severity": "5.3"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "ws",
+   "version": "8.18.0",
+   "ids": [
+    "GHSA-37g9-w4hg-h9qr"
+   ],
+   "aliases": [
+    "CVE-2026-140009",
+    "GHSA-37g9-w4hg-h9qr"
+   ],
+   "max_severity": "7.5"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "ws",
+   "version": "8.18.0",
+   "ids": [
+    "GHSA-58qx-3vcg-4xpx"
+   ],
+   "aliases": [
+    "CVE-2026-45736",
+    "GHSA-58qx-3vcg-4xpx"
+   ],
+   "max_severity": "4.4"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "ws",
+   "version": "8.18.0",
+   "ids": [
+    "GHSA-96hv-2xvq-fx4p"
+   ],
+   "aliases": [
+    "CVE-2026-48779",
+    "GHSA-96hv-2xvq-fx4p"
+   ],
+   "max_severity": "7.5"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "yaml",
+   "version": "2.6.0",
+   "ids": [
+    "GHSA-48c2-rrv3-qjmp"
+   ],
+   "aliases": [
+    "CVE-2026-33532",
+    "GHSA-48c2-rrv3-qjmp"
+   ],
+   "max_severity": "4.3"
+  },
+  {
+   "source": "package-lock.json",
+   "package": "zod",
+   "version": "3.23.8",
+   "ids": [
+    "GHSA-mrhx-c7xc-m3w5"
+   ],
+   "aliases": [
+    "CVE-2023-54404",
+    "GHSA-mrhx-c7xc-m3w5"
+   ],
+   "max_severity": "8.2"
+  }
+ ]
+}

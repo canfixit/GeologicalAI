@@ -1,0 +1,3 @@
+v24.23.0 terrain-data: status=200 body=id,name,dimensions,layers
+v24.23.0 insights: status=200 body=array[5]
+v24.23.0 analysis: status=200 body=status,message,timestamp
