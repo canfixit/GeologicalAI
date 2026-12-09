@@ -35,7 +35,7 @@ verified, and the `.replit` deployment configuration now specifies the productio
 |---|---:|---:|
 | Unique OSV advisories across the npm and Go scan (OSV-Scanner) ‡ | **95** | **3** (2 build tooling, 1 Zod; exceptions through 2027-03-09) |
 | npm audit: critical / high / moderate / low | 2 / 22 / 15 / 3 | 0 / 1 / 6 / 0 * |
-| Packages with advisories present in a deployed runtime (package level: imported by the server or shipped in the browser bundle) | 8 (Express chain ×4, Vite, nanoid, 2 in browser bundle) | 1 (Zod, loaded by the production server) |
+| Packages with advisories present in an assessed runtime (package level: imported by the server or shipped in the browser bundle) | 8 (Express chain ×4, Vite, nanoid, 2 in browser bundle) | 1 (Zod, loaded by the production server) |
 | Vulnerable code paths identified as reachable in the assessed configuration (Go 1.27) § | not counted with this method | **0** |
 | Installed npm packages (lockfile) | 742 | 662 (−80) |
 | Vite dev-server file disclosure (F1) | Reproduced locally; live Replit exposure unverified | **Fixed** (patched Vite; `.replit` no longer specifies the dev server) |
