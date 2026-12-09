@@ -1,0 +1,5 @@
+client/src/components/InteractiveControls.tsx: error TS2304: Cannot find name 'colorByProperty'.
+client/src/components/InteractiveControls.tsx: error TS2304: Cannot find name 'setColorByProperty'.
+client/src/components/ui/interface.tsx: error TS2307: Cannot find module '../game/Confetti' or its corresponding type declarations.
+client/src/components/ui/interface.tsx: error TS2339: Property 'blur' does not exist on type 'Element'.
+server/vite.ts: error TS2322: Type '{ middlewareMode: boolean; hmr: { server: Server<typeof IncomingMessage, typeof ServerResponse>; }; allowedHosts: boolean; }' is not assignable to type 'ServerOptions'.

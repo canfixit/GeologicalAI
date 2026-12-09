@@ -1,0 +1,112 @@
+# Reproducible supply-chain verification harness.
+#
+# Everything runs in containers; no local Node/Go toolchain is required.
+# All images are pinned by digest so results are reproducible and the tooling
+# itself is not a floating supply-chain input.
+#
+#   Regression and smoke tests (default profile):
+#     LABEL=after docker compose -f scripts/security/compose.yml run --rm regression
+#
+#   Security scans (SCA, SBOM, workflow lint, secrets, Scorecard local checks):
+#     LABEL=after docker compose -f scripts/security/compose.yml --profile scan up --abort-on-container-failure=false
+#
+# Reports are written to docs/security/results/$LABEL/.
+name: geoai-security
+
+x-common: &common
+  volumes:
+    - ../..:/src:ro
+    - ../../docs/security/results/${LABEL:-current}:/reports
+  environment:
+    LABEL: ${LABEL:-current}
+    HOST_UID: ${HOST_UID:-1000}
+    HOST_GID: ${HOST_GID:-1000}
+
+x-tool: &tool
+  <<: *common
+  user: "${HOST_UID:-1000}:${HOST_GID:-1000}"
+  profiles: ["scan"]
+
+services:
+  # Real Go backend so the Express proxy is exercised end-to-end (not the mock fallback).
+  go-api:
+    <<: *common
+    image: golang:1.27-bookworm@sha256:d4287285014a0f2664e06158c254c19ac707abbdc2120e66cf6a5b6b6d29ed8f
+    command: >
+      bash -c "cp -r /src/server /tmp/server && cd /tmp/server &&
+               go build -trimpath -o /tmp/goserver . && PORT=8080 /tmp/goserver"
+    healthcheck:
+      test: ["CMD", "curl", "-fs", "http://localhost:8080/api/test"]
+      interval: 3s
+      retries: 40
+
+  regression:
+    <<: *common
+    image: node:22-bookworm@sha256:452a97b71465cc1dfb61eddf8e5f3b6f156bab7de21f37d25d8a61eaccc24844
+    network_mode: "service:go-api"
+    depends_on:
+      go-api:
+        condition: service_healthy
+    command: ["bash", "/src/scripts/security/regression.sh"]
+
+  npm-audit:
+    <<: *tool
+    image: node:22-bookworm@sha256:452a97b71465cc1dfb61eddf8e5f3b6f156bab7de21f37d25d8a61eaccc24844
+    environment:
+      HOME: /tmp
+    working_dir: /src
+    entrypoint: ["bash", "-c", "npm audit --package-lock-only --json > /reports/npm-audit.json; echo npm-audit exit $$?"]
+
+  osv-scanner:
+    <<: *tool
+    image: ghcr.io/google/osv-scanner@sha256:a70ffffc2bfd33482953e5d6b64c6fcdb30239717a07b0f0d3ab2859ce3e4cde
+    command: ["scan", "source", "-r", "/src", "--format", "json", "--output", "/reports/osv-scanner.json"]
+
+  govulncheck:
+    <<: *common
+    profiles: ["scan"]
+    image: golang:1.27-bookworm@sha256:d4287285014a0f2664e06158c254c19ac707abbdc2120e66cf6a5b6b6d29ed8f
+    command: >
+      bash -c "cp -r /src/server /tmp/server && cd /tmp/server &&
+               go install golang.org/x/vuln/cmd/govulncheck@v1.10.0 &&
+               govulncheck -format json ./... > /reports/govulncheck.json;
+               govulncheck ./... | tee /reports/govulncheck.txt;
+               chown -R $$HOST_UID:$$HOST_GID /reports"
+
+  sbom:
+    <<: *tool
+    image: anchore/syft@sha256:e97e20b6e6d1699c60296b66ab337941724f9bd06ac279d893eda89601fc4b2a
+    environment:
+      SYFT_CHECK_FOR_APP_UPDATE: "false"
+    command:
+      - "scan"
+      - "dir:/src"
+      - "--exclude"
+      - "./docs/**"
+      - "--source-name"
+      - "GeologicalAI"
+      - "-o"
+      - "cyclonedx-json=/reports/sbom.cdx.json"
+      - "-o"
+      - "spdx-json=/reports/sbom.spdx.json"
+
+  actionlint:
+    <<: *tool
+    image: rhysd/actionlint@sha256:b1934ee5f1c509618f2508e6eb47ee0d3520686341fec936f3b79331f9315667
+    working_dir: /src
+    entrypoint: ["sh", "-c", "actionlint -no-color > /reports/actionlint.txt 2>&1; echo actionlint exit $$?"]
+
+  gitleaks:
+    <<: *tool
+    image: zricethezav/gitleaks@sha256:c00b6bd0aeb3071cbcb79009cb16a60dd9e0a7c60e2be9ab65d25e6bc8abbb7f
+    command: ["git", "/src", "--no-banner", "--redact", "--report-format", "json", "--report-path", "/reports/gitleaks.json"]
+
+  # Local mode runs only the checks that need no GitHub API token. The full
+  # Scorecard (Branch-Protection, Code-Review, ...) runs in .github/workflows/scorecard.yml.
+  scorecard-local:
+    <<: *tool
+    image: ghcr.io/ossf/scorecard@sha256:70b14bcf41b0a1dda48742257a95bf284f81a6dca866e5c96e3f533bb102666f
+    environment:
+      GITHUB_AUTH_TOKEN: not-used-in-local-mode
+      HOME: /tmp
+    command: ["--local=/src", "--format=json", "--show-details", "--output=/reports/scorecard-local.json"]
