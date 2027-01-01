@@ -31,7 +31,7 @@ services:
   # Real Go backend so the Express proxy is exercised end-to-end (not the mock fallback).
   go-api:
     <<: *common
-    image: golang:1.27-bookworm@sha256:d4287285014a0f2664e06158c254c19ac707abbdc2120e66cf6a5b6b6d29ed8f
+    image: golang:1.27-bookworm@sha256:d545147393d9f53226bb60624f0f53a6173493c9d3eb456ec800e15b9152036e
     command: >
       bash -c "cp -r /src/server /tmp/server && cd /tmp/server &&
                go build -trimpath -o /tmp/goserver . && PORT=8080 /tmp/goserver"
@@ -42,7 +42,7 @@ services:
 
   regression:
     <<: *common
-    image: node:22-bookworm@sha256:452a97b71465cc1dfb61eddf8e5f3b6f156bab7de21f37d25d8a61eaccc24844
+    image: node:26-bookworm@sha256:46b1474ea201f33d5e7e48161021d9951de265d886ec0e638ebfb430ac3e84be
     network_mode: "service:go-api"
     depends_on:
       go-api:
@@ -51,7 +51,7 @@ services:
 
   npm-audit:
     <<: *tool
-    image: node:22-bookworm@sha256:452a97b71465cc1dfb61eddf8e5f3b6f156bab7de21f37d25d8a61eaccc24844
+    image: node:26-bookworm@sha256:46b1474ea201f33d5e7e48161021d9951de265d886ec0e638ebfb430ac3e84be
     environment:
       HOME: /tmp
     working_dir: /src
@@ -59,13 +59,13 @@ services:
 
   osv-scanner:
     <<: *tool
-    image: ghcr.io/google/osv-scanner@sha256:a70ffffc2bfd33482953e5d6b64c6fcdb30239717a07b0f0d3ab2859ce3e4cde
+    image: ghcr.io/google/osv-scanner@sha256:d643fe87a1690564aad3675d994a2b602b03ac8284f54ee832b2222d0c0c2612
     command: ["scan", "source", "-r", "/src", "--format", "json", "--output", "/reports/osv-scanner.json"]
 
   govulncheck:
     <<: *common
     profiles: ["scan"]
-    image: golang:1.27-bookworm@sha256:d4287285014a0f2664e06158c254c19ac707abbdc2120e66cf6a5b6b6d29ed8f
+    image: golang:1.27-bookworm@sha256:d545147393d9f53226bb60624f0f53a6173493c9d3eb456ec800e15b9152036e
     command: >
       bash -c "cp -r /src/server /tmp/server && cd /tmp/server &&
                go install golang.org/x/vuln/cmd/govulncheck@v1.10.0 &&
@@ -75,7 +75,7 @@ services:
 
   sbom:
     <<: *tool
-    image: anchore/syft@sha256:e97e20b6e6d1699c60296b66ab337941724f9bd06ac279d893eda89601fc4b2a
+    image: anchore/syft@sha256:1be4f32a53fdf0e20751603b88a26853044648089a017cc5cad7f5778a9fda03
     environment:
       SYFT_CHECK_FOR_APP_UPDATE: "false"
     command:
